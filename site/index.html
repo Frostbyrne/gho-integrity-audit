@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GHO Integrity Audit — errors in WHO's Global Health Observatory</title>
+<meta name="description" content="A reproducible integrity audit of all 9.5 million records in the WHO Global Health Observatory API, and of WHO data republished by the World Bank, UN SDG database and Our World in Data. 12 confirmed root causes, with machine-readable corrections.">
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--border:#e2e1dc;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#77766f;--good:#0ca30c;--warning:#fab219;--serious:#ec835a;--critical:#d03b3b;--link:#1c5cab}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--border:#383835;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a998f;--link:#86b6ef}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--border:#383835;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a998f;--link:#86b6ef}
+*{box-sizing:border-box}body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 80px}
+a{color:var(--link)}h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2.2em 0 .6em;padding-top:.6em;border-top:1px solid var(--border)}
+h3{font-size:1.05rem;margin:0 0 .3em}
+.lede{font-size:1.12rem;color:var(--text-secondary)}
+.kicker{color:var(--text-muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.tile{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.tile .n{font-size:1.9rem;font-weight:650;line-height:1.1}.tile .l{color:var(--text-secondary);font-size:.9rem}
+.card{border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--surface-2)}
+.card p{margin:.35em 0}.meta{color:var(--text-muted);font-size:.85rem}
+.sev{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;margin-right:6px}
+.sev i{width:10px;height:10px;border-radius:50%;display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6em 0}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--text-secondary);font-weight:600}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code{font-size:.85em;background:var(--surface-2);padding:1px 4px;border-radius:4px}
+pre{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:12px;overflow:auto;font-size:.82rem}
+.small{font-size:.85rem}.muted{color:var(--text-muted)}
+</style>
+</head>
+<body><div class="viz-root"><main>
+<div class="kicker">Open data audit · WHO Global Health Observatory · December 2026</div>
+<h1>We checked all 9.5 million records in WHO's Global Health Observatory</h1>
+<p class="lede">The <a href="https://www.who.int/data/gho">Global Health Observatory</a> (GHO) is WHO's main public data portal. Its API feeds SDG monitoring, World Health Statistics, research and downstream portals. We ran a <b>pre-registered</b> set of logical-consistency checks over every record of all 3,095 indicators, re-checked every flag against the live API, and had an independent verifier hand-check a random sample. We found <b>12 confirmed root causes</b> affecting <b>≈ 130,000 records</b>. One is a WHO burden-of-disease indicator (YLD rates) that mostly contains a <i>different measure</i> (DALY rates). We also publish <b>machine-readable corrections</b> for the cases where the right value can be derived without guessing.</p>
+<div class="tiles">
+<div class="tile"><div class="n">9,520,042</div><div class="l">records checked (3,095 indicators)</div></div>
+<div class="tile"><div class="n">12</div><div class="l">confirmed root causes, none previously reported that we could find</div></div>
+<div class="tile"><div class="n">84%</div><div class="l">of cause-specific cells in <code>GHE_YLDRATE</code> hold DALY rates, not YLD rates</div></div>
+<div class="tile"><div class="n">83–90%</div><div class="l">exact agreement of World Bank, UN SDG and OWID copies with GHO; no transcription errors found</div></div>
+</div>
+
+<h2>Confirmed problems</h2>
+<p class="small muted">Each card is one root cause. All were present in the live API on 2026-12-07. Links open the affected records in the GHO OData API. Severity: <b>HIGH</b> = wrong numbers in the numeric field users download; <b>MEDIUM</b> = wrong display string, unit label or interval; <b>DATA LOSS</b> = records that can't be used.</p>
+<div id="cards"></div>
+
+<h2>Republished copies: a clean bill, with one twist</h2>
+<p>We compared <b>818,000 country-year cells</b> of WHO-, UNICEF-, UN IGME- and UNAIDS-sourced series republished by the <b>World Bank</b> (WDI/HNP), the <b>UN SDG Global Database</b> and <b>Our World in Data</b> against GHO. The comparison controls for documented unit differences (per 1,000 vs per 10,000), censored values ("&lt;0.01"), float noise and rounding.</p>
+<table><thead><tr><th>Republisher</th><th class="num">Series</th><th class="num">Cells</th><th class="num">Exact match</th><th class="num">Differs (no error signature)</th></tr></thead><tbody>
+<tr><td>World Bank WDI/HNP</td><td class="num">129</td><td class="num">535k</td><td class="num">83.2%</td><td class="num">16.6%</td></tr>
+<tr><td>UN SDG Global Database</td><td class="num">44</td><td class="num">226k</td><td class="num">89.9%</td><td class="num">9.9%</td></tr>
+<tr><td>Our World in Data</td><td class="num">10</td><td class="num">57k</td><td class="num">86.2%</td><td class="num">13.0%</td></tr></tbody></table>
+<p>We searched for transcription-error signatures: ×10ⁿ scaling, male/female swaps, country swaps and year shifts. The rate of hits matched a null baseline, so <b>we found no evidence of copying errors</b>. The one candidate, a reciprocal sex swap for Gambia 1992, turned out on inspection to be two vintages crossing by coincidence. Where the copies differ, the cause is usually <b>vintage</b>, and often it is <b>GHO that carries the older estimates</b>: anaemia (GHO records dated 2022), adolescent mortality (2023), HALE (ends 2021). If you need the newest WHO-sourced number, the GHO API is not always the place to get it.</p>
+
+<h2>How we did it</h2>
+<ol>
+<li><b>Snapshot.</b> All 3,095 indicators via the GHO OData API (2026-12-07, 9,520,042 records; record counts match the server's <code>$count</code>), plus 3.1 M cells from the World Bank, UN SDG and OWID APIs. The fetchers are resumable, and file checksums are published.</li>
+<li><b>Pre-registered checks</b> (<a href="https://github.com/Frostbyrne/gho-integrity-audit/blob/main/CHECKS.md">CHECKS.md</a>, written before looking at the data): interval ordering, estimate within its interval, logical domains, display string vs numeric field, duplicate keys, sex bounds for rates, count additivity, nesting (subset ≤ total, severe ≤ all), aggregate bounds, 10ⁿ jumps, copy-paste clusters, and republisher signatures. Flags are classed ERROR / LIKELY ERROR / ANOMALY.</li>
+<li><b>Live re-check.</b> All 17,002 unannotated ERROR / LIKELY ERROR flags were re-fetched live: all were still present.</li>
+<li><b>Independent hand verification</b> of a seeded random sample (up to 50 per check). Measured precision is below. Several check families had poor precision; we report that rather than hide it, and none of their flags appear in the confirmed list unless they were individually confirmed.</li>
+<li><b>Root-cause analysis.</b> Flags were traced back to causes. Some causes were found by the verifier beyond the checks (e.g. the YLD/DALY substitution; the wasting unit label).</li>
+</ol>
+<table><thead><tr><th>Check</th><th>Class</th><th class="num">Flags</th><th class="num">Sampled</th><th class="num">Precision</th></tr></thead><tbody id="prec"></tbody></table>
+<p class="small muted">Precision = true / (true + false) on the hand-checked sample; "uncertain" verdicts are excluded (a lower bound counting them as false is in <code>verify/precision.csv</code>). Large systematic groups dominate some samples, so this is per-flag precision, not per-indicator.</p>
+
+<h2>Limitations</h2>
+<ul>
+<li>We audit the <b>API</b>. WHO's human-facing pages (data.who.int) render tables in JavaScript and could not be checked automatically. Some of these errors may not appear there.</li>
+<li>"Not previously reported" means our web searches for the indicator codes and symptoms found nothing. WHO may already know about some of these internally.</li>
+<li>Logical checks catch only errors that break an identity or bound. Plausible-but-wrong numbers are invisible to this method.</li>
+<li>Several affected indicators belong to older estimate rounds (e.g. GHE 2000–2012) that are still being served. Their impact depends on who still downloads them.</li>
+</ul>
+
+<h2>Corrections &amp; reproduce</h2>
+<p><a href="https://github.com/Frostbyrne/gho-integrity-audit/tree/main/corrections">corrections/</a> contains a per-record corrections table (published value → corrected value, or "withdraw" where no value can be derived) and <code>apply_corrections.py</code>.</p>
+<pre>git clone https://github.com/Frostbyrne/gho-integrity-audit && cd gho-integrity-audit
+python3 -m venv .venv && .venv/bin/pip install pandas pyarrow requests
+.venv/bin/python fetch/fetch_gho.py && .venv/bin/python fetch/build_tables.py   # snapshot
+.venv/bin/python checks/run_checks.py                                         # checks A–C
+.venv/bin/python checks/d_republished.py                                      # republisher checks</pre>
+<p class="small muted">Code MIT; outputs CC-BY-4.0. GHO data © World Health Organization. This audit is independent and not affiliated with WHO. Corrections and rebuttals are welcome as issues on the <a href="https://github.com/Frostbyrne/gho-integrity-audit">repository</a>.</p>
+</main></div>
+<script>
+const C=/*__CARDS__*/[];const P=/*__PREC__*/[];
+const SEV={HIGH:"var(--critical)",MEDIUM:"var(--serious)","DATA LOSS":"var(--warning)"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.getElementById("cards").innerHTML=C.map(c=>`<div class="card"><h3><span class="sev"><i style="background:${SEV[c.sev]}"></i>${c.sev}</span>${esc(c.title)}</h3><p>${c.what}</p><p class="meta">${esc(c.extent)} · <a href="${c.url}">example record</a>${c.fix?` · fix: ${esc(c.fix)}`:""}</p></div>`).join("");
+document.getElementById("prec").innerHTML=P.map(p=>`<tr><td>${p.check}</td><td>${p.cls}</td><td class="num">${p.flags}</td><td class="num">${p.n}</td><td class="num">${p.prec}</td></tr>`).join("");
+</script>
+</body></html>

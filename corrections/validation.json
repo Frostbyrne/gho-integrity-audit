@@ -1,0 +1,690 @@
+{
+ "RC01": {
+  "n_records": 165900,
+  "n_with_dalyrate": 146101,
+  "n_substituted_rule": 94304,
+  "n_replace": 75799,
+  "n_withdraw": 18505,
+  "n_negative": 3471,
+  "n_flag_no_dalyrate": 2447,
+  "n_no_dalyrate": 4740,
+  "verify_n": 75796,
+  "verify_median_ratio": 1.0000003157493316,
+  "verify_within_1pct": 0.9161037521768959,
+  "verify_within_5pct": 0.9893002269249037,
+  "verify_YLDNUMge1000_n": 66493,
+  "verify_YLDNUMge1000_within_1pct": 0.9468966658144466,
+  "verify_YLDNUMge1000_within_5pct": 0.9918186876814101,
+  "published_vs_check_median_ratio": 0.21822238748950368,
+  "pop_YLL_over_pop_DALY_median": 0.9999998103907255,
+  "audit_flags_after_correction": {
+   "B2": {
+    "resolved": 1940,
+    "withdrawn": 255,
+    "still": 150
+   },
+   "B4": {
+    "resolved": 689,
+    "withdrawn": 0,
+    "still": 79
+   }
+  },
+  "B2_violations_before": [
+   2357,
+   11060
+  ],
+  "B2_violations_after_(cells_with_all_3_sexes_nonnull)": [
+   160,
+   9951
+  ]
+ },
+ "RC02": {
+  "n_records": 14112,
+  "n_affected": 9855,
+  "affected_iff_point_ge_10000": true,
+  "formatter_reproduces_unaffected_full_string": 1.0,
+  "formatter_reproduces_point_and_low_on_affected": 1.0
+ },
+ "RC03": {
+  "per_indicator": {
+   "SA_0000001676": {
+    "name": "Production in 1000s hectolitres",
+    "n": 1832,
+    "n_corrected": 508,
+    "max_published_NumericValue": 955.0,
+    "max_corrected": 306100.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001677": {
+    "name": "Imports in 1000s hectolitres",
+    "n": 1512,
+    "n_corrected": 97,
+    "max_published_NumericValue": 993.0,
+    "max_corrected": 34476.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001678": {
+    "name": "Sales of beer in 1000s hectolitres",
+    "n": 1813,
+    "n_corrected": 800,
+    "max_published_NumericValue": 994.0,
+    "max_corrected": 437979.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001679": {
+    "name": "Exports of beer (barley) in 1000s hectolitres",
+    "n": 1626,
+    "n_corrected": 164,
+    "max_published_NumericValue": 984.0,
+    "max_corrected": 19525.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001684": {
+    "name": "Sales of wine in 1000s hectolitres",
+    "n": 623,
+    "n_corrected": 258,
+    "max_published_NumericValue": 984.0,
+    "max_corrected": 34500.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001685": {
+    "name": "Sales of spirits in 1000s hectolitres",
+    "n": 198,
+    "n_corrected": 54,
+    "max_published_NumericValue": 984.0,
+    "max_corrected": 22230.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001686": {
+    "name": "Exports of wine (grape) in 1000s hectolitres",
+    "n": 1283,
+    "n_corrected": 87,
+    "max_published_NumericValue": 992.0,
+    "max_corrected": 18507.0,
+    "A4_value_string_agrees_after": 1.0
+   },
+   "SA_0000001687": {
+    "name": "Exports of spirits in 1000s hectolitres",
+    "n": 1178,
+    "n_corrected": 45,
+    "max_published_NumericValue": 973.0,
+    "max_corrected": 11386.0,
+    "A4_value_string_agrees_after": 1.0
+   }
+  },
+  "threshold_crossings_n": 89,
+  "crossing_median_abs_log10_ratio_before": 2.906271645778133,
+  "crossing_median_abs_log10_ratio_after": 0.09372835422186718,
+  "crossing_share_within_2x_before": 0.0,
+  "crossing_share_within_2x_after": 0.8764044943820225,
+  "USA_beer_sales_corrected_1000hl": {
+   "2000": 235047.0,
+   "2001": 236654.0,
+   "2002": 214208.0,
+   "2003": 208401.0,
+   "2004": 212666.0,
+   "2005": 210831.0,
+   "2006": 211691.0,
+   "2007": 240404.0,
+   "2008": 241366.0,
+   "2009": 236056.0
+  },
+  "USA_beer_sales_billion_litres_2005": 21.0831
+ },
+ "RC04": {
+  "cells_checked": 208047,
+  "cells_daly_ne_yll_plus_yld": 1882,
+  "cells_yll_gt_daly": 200,
+  "top_causes": {
+   "GHECAUSES_GHE086": 521,
+   "GHECAUSES_GHE082": 239,
+   "GHECAUSES_GHE060": 37,
+   "GHECAUSES_GHE000": 15,
+   "GHECAUSES_GHE130": 13
+  },
+  "b3_flags": 66,
+  "b3_records_flagged": 198
+ },
+ "RC05": {
+  "indicators": 14,
+  "per_indicator": {
+   "FOODBORNE_YLD_CASE": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_ILL_100K": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_YLD_100K": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_DTH_100K": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_YLD": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_DALY_CASE": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_DALY_100k": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_DTH": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_YLL_100K": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_YLL": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_ILL": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_DALY": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_YLL_CASE": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1452,
+    "groups_identical_values": 66
+   },
+   "FOODBORNE_DTH_CASE": {
+    "n": 3498,
+    "dup_groups": 198,
+    "dup_records": 1584,
+    "withdrawn_records": 1347,
+    "groups_identical_values": 73
+   }
+  },
+  "total_dup_records": 22176,
+  "total_withdrawn": 20223
+ },
+ "RC06": {
+  "per_indicator": {
+   "TOTENV_5": {
+    "name": "Deaths attributable to the environment (%)",
+    "n": 205,
+    "n_corrected": 194,
+    "n_already_percent_scale": 11,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     7.0,
+     32.0
+    ],
+    "already_percent_examples": [
+     [
+      "OECD_NON_SEAR",
+      "28"
+     ],
+     [
+      "OECD_HII_EUR",
+      "12"
+     ],
+     [
+      "OECD_HII_AMR",
+      "11"
+     ]
+    ]
+   },
+   "TOTENV_6": {
+    "name": "Disability-adjusted life years (DALYs) attributable to the environment (%)",
+    "n": 205,
+    "n_corrected": 194,
+    "n_already_percent_scale": 11,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     9.0,
+     31.0
+    ],
+    "already_percent_examples": [
+     [
+      "OECD_NON_EUR",
+      "17"
+     ],
+     [
+      "OECD_HII_EUR",
+      "13"
+     ],
+     [
+      "OECD_NON_EMR",
+      "21"
+     ]
+    ]
+   },
+   "TOTENV_11": {
+    "name": "Deaths attributable to the environment in children under 5 years (%)",
+    "n": 15,
+    "n_corrected": 13,
+    "n_already_percent_scale": 0,
+    "n_zero": 2,
+    "low_high_present": 0,
+    "value_range": [
+     0.0,
+     58.0
+    ],
+    "already_percent_examples": []
+   },
+   "TOTENV_12": {
+    "name": "DALYs attributable to the environment in children under 5 years (%)",
+    "n": 15,
+    "n_corrected": 15,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     3.0,
+     66.0
+    ],
+    "already_percent_examples": []
+   },
+   "LEAD_1": {
+    "name": "Percentage of the children under 15 years with blood lead levels above 5ug/dl",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     5.0,
+     78.0
+    ],
+    "already_percent_examples": []
+   },
+   "LEAD_2": {
+    "name": "Percentage of the children under 15 years with blood lead levels above 10ug/dl",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     1.0,
+     34.0
+    ],
+    "already_percent_examples": []
+   },
+   "LEAD_3": {
+    "name": "Percentage of the adults (15+ years) with blood lead levels above 5ug/dl",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     6.0,
+     79.0
+    ],
+    "already_percent_examples": []
+   },
+   "LEAD_4": {
+    "name": "Percentage of the adults (15+ years) with blood lead levels above 10ug/dl",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     1.0,
+     35.0
+    ],
+    "already_percent_examples": []
+   },
+   "SHS_1": {
+    "name": "Percentage of children under 15 years exposed to second-hand smoke",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     12.0,
+     68.0
+    ],
+    "already_percent_examples": []
+   },
+   "SHS_2": {
+    "name": "Percentage of women (15+ years) exposed to second-hand smoke",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     10.0,
+     61.0
+    ],
+    "already_percent_examples": []
+   },
+   "SHS_3": {
+    "name": "Percentage of men (15+ years) exposed to second-hand smoke",
+    "n": 8,
+    "n_corrected": 8,
+    "n_already_percent_scale": 0,
+    "n_zero": 0,
+    "low_high_present": 0,
+    "value_range": [
+     6.0,
+     60.0
+    ],
+    "already_percent_examples": []
+   }
+  }
+ },
+ "RC07": {
+  "n_outside_ci": 105,
+  "withdraw_unregion": 50,
+  "flag_small_country": 55,
+  "other_outside": 0,
+  "x10_brackets_point": 1.0
+ },
+ "RC08": {
+  "SA_0000001822": {
+   "n_withdrawn": 46,
+   "by_year": {
+    "2018": 46
+   },
+   "locations": [
+    "ARE",
+    "ATG",
+    "BHR",
+    "BHS",
+    "BLZ",
+    "BRB",
+    "BRN",
+    "CHE",
+    "EST",
+    "GNQ",
+    "GRD",
+    "HRV",
+    "HUN",
+    "LCA",
+    "LVA",
+    "MDV",
+    "MLT",
+    "QAT",
+    "SYC",
+    "THA"
+   ]
+  },
+  "SA_0000001409": {
+   "n_withdrawn": 40,
+   "by_year": {
+    "2010": 3,
+    "2020": 3,
+    "2009": 3,
+    "2016": 3,
+    "2012": 3,
+    "2011": 3,
+    "2015": 3,
+    "2014": 2,
+    "2017": 2,
+    "2019": 2,
+    "2018": 2,
+    "2013": 2,
+    "2004": 1,
+    "2000": 1,
+    "2006": 1,
+    "2007": 1,
+    "2002": 1,
+    "2003": 1,
+    "2005": 1,
+    "2001": 1,
+    "2008": 1
+   },
+   "locations": [
+    "ARE"
+   ]
+  },
+  "SA_0000001746": {
+   "n_withdrawn": 1,
+   "by_year": {
+    "2015": 1
+   },
+   "locations": [
+    "VCT"
+   ]
+  }
+ },
+ "RC09": {
+  "sum_countries_over_global": [
+   0.99995,
+   0.99888,
+   0.98907,
+   0.98909
+  ],
+  "CHN_2020": 87447.2,
+  "livingwith_over_carrier_median": 1011.6069135802469,
+  "livingwith_over_carrier_n": 75,
+  "livingwith_over_carrier_IQR": [
+   691.6827832169969,
+   1416.431879600132
+  ]
+ },
+ "RC10": {
+  "NUTWASTINGNUM": {
+   "GLOBAL_2022": 44157.8,
+   "implied_u5_pop_median": 649545.1612903225,
+   "implied_u5_pop_range": [
+    622359.5505617977,
+    697847.8260869565
+   ]
+  },
+  "NUTSEVWASTINGNUM": {
+   "GLOBAL_2022": 12655.6,
+   "implied_u5_pop_median": 648416.6666666667,
+   "implied_u5_pop_range": [
+    616375.0,
+    709120.0
+   ]
+  }
+ },
+ "RC11": {
+  "HIV_ARTCOVERAGE": {
+   "withdraw": 13,
+   "flag": 13,
+   "withdraw_years": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  "HIV_STATUSKNOWNART": {
+   "withdraw": 11,
+   "flag": 0,
+   "withdraw_years": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  }
+ },
+ "RC12": {
+  "cells": [
+   "CPV 2001: 10: urban/rural >100% (311.03, 246.1); 10: national 2.81 outside urban-rural [311.03, 246.1]; 25: national 0.49 outside urban-rural [33.76, 66.88]",
+   "OMN 1999: 10: national 0.63 outside urban-rural [0.01, 0.01]",
+   "YEM 1998: 10: national 6.09 outside urban-rural [0.05, 0.06]; URB: >25% share 1.02 above >10% share 0.05; RUR: >25% share 1.46 above >10% share 0.06"
+  ],
+  "records_withdrawn": 8
+ },
+ "counts": [
+  {
+   "root_cause_id": "RC01",
+   "action": "flag",
+   "rows": 2447,
+   "records": 2447
+  },
+  {
+   "root_cause_id": "RC01",
+   "action": "replace",
+   "rows": 151598,
+   "records": 75799
+  },
+  {
+   "root_cause_id": "RC01",
+   "action": "withdraw",
+   "rows": 18505,
+   "records": 18505
+  },
+  {
+   "root_cause_id": "RC02",
+   "action": "replace",
+   "rows": 9855,
+   "records": 9855
+  },
+  {
+   "root_cause_id": "RC03",
+   "action": "replace",
+   "rows": 2013,
+   "records": 2013
+  },
+  {
+   "root_cause_id": "RC04",
+   "action": "flag",
+   "rows": 5844,
+   "records": 5756
+  },
+  {
+   "root_cause_id": "RC05",
+   "action": "flag",
+   "rows": 1953,
+   "records": 1953
+  },
+  {
+   "root_cause_id": "RC05",
+   "action": "withdraw",
+   "rows": 20223,
+   "records": 20223
+  },
+  {
+   "root_cause_id": "RC06",
+   "action": "replace",
+   "rows": 472,
+   "records": 472
+  },
+  {
+   "root_cause_id": "RC07",
+   "action": "flag",
+   "rows": 55,
+   "records": 55
+  },
+  {
+   "root_cause_id": "RC07",
+   "action": "withdraw",
+   "rows": 50,
+   "records": 50
+  },
+  {
+   "root_cause_id": "RC08",
+   "action": "withdraw",
+   "rows": 87,
+   "records": 87
+  },
+  {
+   "root_cause_id": "RC09",
+   "action": "relabel",
+   "rows": 1,
+   "records": 1
+  },
+  {
+   "root_cause_id": "RC10",
+   "action": "relabel",
+   "rows": 2,
+   "records": 1
+  },
+  {
+   "root_cause_id": "RC11",
+   "action": "flag",
+   "rows": 13,
+   "records": 13
+  },
+  {
+   "root_cause_id": "RC11",
+   "action": "withdraw",
+   "rows": 24,
+   "records": 24
+  },
+  {
+   "root_cause_id": "RC12",
+   "action": "flag",
+   "rows": 4,
+   "records": 4
+  },
+  {
+   "root_cause_id": "RC12",
+   "action": "withdraw",
+   "rows": 8,
+   "records": 8
+  }
+ ]
+}
