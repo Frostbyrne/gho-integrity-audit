@@ -1,0 +1,25 @@
+pattern,republisher,cells_with_hit,confirmed_cells,eligible_mismatch_cells,label,hit_rate
+alpha_neighbour,OWID,23,0,6463,pre-registered,0.0035587188612099642
+alpha_neighbour,SDG,58,0,19422,pre-registered,0.002986304191123468
+alpha_neighbour,WB,121,0,70497,pre-registered,0.0017163850944011802
+iso_neighbour,OWID,24,0,6463,pre-registered,0.0037134457682190935
+iso_neighbour,SDG,48,0,19422,pre-registered,0.002471424158171146
+iso_neighbour,WB,114,0,70497,pre-registered,0.0016170900889399549
+other_sex,OWID,134,0,6463,pre-registered,0.02073340553922327
+other_sex,SDG,23,0,19422,pre-registered,0.0011842240757903408
+other_sex,WB,161,2,70497,pre-registered,0.002283785125608182
+year_minus1,OWID,98,0,6463,pre-registered,0.01516323688689463
+year_minus1,SDG,109,0,19422,pre-registered,0.005612192359180311
+year_minus1,WB,469,0,70497,pre-registered,0.006652765365902095
+year_plus1,OWID,192,0,6463,pre-registered,0.029707566145752748
+year_plus1,SDG,129,0,19422,pre-registered,0.0066419524250849555
+year_plus1,WB,502,0,70497,pre-registered,0.007120870391647872
+null_iso_offset,OWID,20,0,6463,post-hoc baseline,0.0030945381401825778
+null_iso_offset,SDG,43,0,19422,post-hoc baseline,0.002213984141694985
+null_iso_offset,WB,120,0,70497,post-hoc baseline,0.0017022000936210051
+null_year_minus2,OWID,92,0,6463,post-hoc baseline,0.014234875444839857
+null_year_minus2,SDG,105,0,19422,post-hoc baseline,0.0054062403459993824
+null_year_minus2,WB,400,0,70497,post-hoc baseline,0.005674000312070017
+null_year_plus2,OWID,138,0,6463,post-hoc baseline,0.021352313167259787
+null_year_plus2,SDG,114,0,19422,post-hoc baseline,0.005869632375656472
+null_year_plus2,WB,446,0,70497,post-hoc baseline,0.006326510347958069

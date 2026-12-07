@@ -1,0 +1,191 @@
+source,series_code,gho_indicator_code,gho_code_used,mapping_label,agency_ok,producer_differs,unit_factor,method,note
+OWID,child-mortality-igme::observation_value__indicator_child_mortality_rate__sex_total__wealth_quintile_total__unit_of_measure_deaths_per_100_live_births,MDG_0000000007,MDG_0000000007,pre-registered,True,False,10.0,curated,"UNIT: OWID per 100 live births vs GHO per 1,000 (x10)"
+OWID,healthy-life-expectancy-at-birth::healthy_life_expectancy__hale__at_birth__years__sex_both_sexes,WHOSIS_000002,WHOSIS_000002,pre-registered,True,False,1.0,curated,
+OWID,incidence-of-malaria::sh_mlr_incd_p3,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,pre-registered,True,False,1.0,curated,OWID took it from WDI SH.MLR.INCD.P3 (2nd-hand)
+OWID,incidence-of-tuberculosis-sdgs::e_inc_100k,MDG_0000000020,MDG_0000000020,pre-registered,True,False,1.0,curated,
+OWID,infant-mortality::observation_value__indicator_infant_mortality_rate__sex_total__wealth_quintile_total__unit_of_measure_deaths_per_100_live_births,MDG_0000000001,MDG_0000000001,pre-registered,True,False,10.0,curated,"UNIT: OWID per 100 live births vs GHO per 1,000 (x10)"
+OWID,share-of-children-immunized-dtp3::coverage__antigen_dtpcv3,WHS4_100,WHS4_100,pre-registered,True,False,1.0,curated,
+OWID,share-of-children-vaccinated-against-measles::coverage__antigen_mcv1,WHS8_110,WHS8_110,pre-registered,True,False,1.0,curated,
+OWID,share-of-children-younger-than-5-who-suffer-from-stunting::stunting_prevalence_among_children_under_5_years_of_age__pct_height_for_age__lt__2_sd__survey_based_estimates__sex_both_sexes,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,pre-registered,True,False,1.0,curated,survey-based estimates
+OWID,share-of-the-population-infected-with-hiv::hiv_prevalence__age_15_49__sex_total__estimate_central,MDG_0000000029,MDG_0000000029,pre-registered,True,False,1.0,curated,"UNAIDS, ages 15-49"
+OWID,universal-health-coverage-index::uhc_service_coverage_index__sdg_3_8_1,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,pre-registered,True,False,1.0,curated,
+UN_SDG,EG_EGY_CLEAN,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,pre-registered,True,False,1.0,curated,
+UN_SDG,EN_ATM_PM25,SDGPM25,SDGPM25,pre-registered,True,False,1.0,curated,
+UN_SDG,EN_WWT_WWDS,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,pre-registered,True,False,1.0,curated,
+UN_SDG,SG_REG_BRTH,SG_REG_BRTH,SG_REG_BRTH,pre-registered,True,False,1.0,curated,identical code in GHO
+UN_SDG,SG_REG_CENSUS,SG_REG_CENSUS,SG_REG_CENSUS,pre-registered,False,False,1.0,curated,identical code in GHO
+UN_SDG,SG_REG_CENSUSN,SG_REG_CENSUSN,SG_REG_CENSUSN,pre-registered,False,False,1.0,curated,identical code in GHO
+UN_SDG,SH_AAP_ASMORT,AIR_50,AIR_50,pre-registered,True,False,1.0,curated,age-standardized
+UN_SDG,SH_ACS_DTP3,WHS4_100,WHS4_100,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_ACS_HPV,SDGHPVRECEIVED,SDGHPVRECEIVED,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_ACS_MCV2,MCV2,MCV2,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_ACS_PCV3,PCV3,PCV3,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_BLD_ECOLI,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_BLD_MRSA,AMR_INFECT_MRSA,AMR_INFECT_MRSA,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DTH_NCOM,NCDMORT3070,NCDMORT3070,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DYN_IMRT,MDG_0000000001,MDG_0000000001,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DYN_IMRTN,CM_02,CM_02,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DYN_MORT,MDG_0000000007,MDG_0000000007,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DYN_MORTN,CM_01,CM_01,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DYN_NMRT,WHOSIS_000003,WHOSIS_000003,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_DYN_NMRTN,CM_03,CM_03,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_FPL_MTMM,SDGFPALL,SDGFPALL,pre-registered,False,False,1.0,curated,UN Pop Division modelled
+UN_SDG,SH_H2O_SAFE,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_HAP_ASMORT,AIR_52,AIR_52,pre-registered,True,False,1.0,curated,age-standardized
+UN_SDG,SH_HLF_EMED,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_LGR_ACSRHE,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,pre-registered,False,False,1.0,curated,"sub-component series (C1..C13, S1..S4) left unmapped"
+UN_SDG,SH_PRV_SMOK,M_Est_tob_curr_std,M_Est_tob_curr_std,pre-registered,True,False,1.0,curated,age-standardized
+UN_SDG,SH_SAN_DEFECT,WSH_SANITATION_OD,WSH_SANITATION_OD,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_SAN_HNDWSH,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_SAN_SAFE,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_ANEM_NPRG,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_ANEM_PREG,NUTRITION_ANAEMIA_PREGNANT_PREV,NUTRITION_ANAEMIA_PREGNANT_PREV,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_ASAIRP,SDGAIRBODA,SDGAIRBODA,pre-registered,True,False,1.0,curated,age-standardized
+UN_SDG,SH_STA_BRTC,MDG_0000000025,MDG_0000000025,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_FGMS,SH_STA_FGMS,SH_STA_FGMS,pre-registered,True,False,1.0,curated,identical code in GHO
+UN_SDG,SH_STA_MALR,SDGMALARIA,MALARIA_EST_INCIDENCE,post-hoc (fallback code),True,False,1.0,curated,= MALARIA_EST_INCIDENCE
+UN_SDG,SH_STA_MORT,MDG_0000000026,MDG_0000000026,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_POISN,SDGPOISON,SDGPOISON,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_SCIDE,SDGSUICIDE,SDGSUICIDE,pre-registered,True,False,1.0,curated,crude
+UN_SDG,SH_STA_STNT,NUTSTUNTINGPREV,NUTSTUNTINGPREV,pre-registered,True,False,1.0,curated,JME model-based
+UN_SDG,SH_STA_TRAF,RS_198,RS_198,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_TRAFN,RS_196,RS_196,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_STA_WAST,NUTRITION_WH_2,NUTRITION_WH_2,pre-registered,True,False,1.0,curated,JME survey-based
+UN_SDG,SH_TBS_INCD,MDG_0000000020,MDG_0000000020,pre-registered,True,False,1.0,curated,
+UN_SDG,SH_TRP_INTVN,SDGNTDTREATMENT,SDGNTDTREATMENT,pre-registered,True,False,1.0,curated,
+UN_SDG,SN_STA_OVWGT,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,pre-registered,True,False,1.0,curated,JME model-based
+UN_SDG,SN_STA_OVWGTN,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,pre-registered,True,False,1.0,curated,thousands
+UN_SDG,SP_DYN_MRBF15,SP_DYN_MRBF15,SP_DYN_MRBF15,pre-registered,True,False,1.0,curated,identical code in GHO
+UN_SDG,SP_DYN_MRBF18,SP_DYN_MRBF18,SP_DYN_MRBF18,pre-registered,True,False,1.0,curated,identical code in GHO
+WB_HNP,SH.DTH.1014.FE,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,pre-registered,True,False,1.0,curated(base code),IGME; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.1014.MA,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,pre-registered,True,False,1.0,curated(base code),IGME; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.1019,DEATHADO,DEATHADO,pre-registered,True,False,1.0,curated,IGME
+WB_HNP,SH.DTH.1019.FE,DEATHADO,DEATHADO,pre-registered,True,False,1.0,curated(base code),IGME; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.1019.MA,DEATHADO,DEATHADO,pre-registered,True,False,1.0,curated(base code),IGME; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.IMRT.FE,CM_02,CM_02,pre-registered,True,False,1.0,curated(base code),IGME infant deaths (number); variant FE -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.IMRT.MA,CM_02,CM_02,pre-registered,True,False,1.0,curated(base code),IGME infant deaths (number); variant MA -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.MORT.FE,CM_01,CM_01,pre-registered,True,False,1.0,curated(base code),IGME under-five deaths (number); variant FE -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DTH.MORT.MA,CM_01,CM_01,pre-registered,True,False,1.0,curated(base code),IGME under-five deaths (number); variant MA -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DYN.1014.FE,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,pre-registered,True,False,1.0,curated(base code),IGME; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DYN.1014.MA,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,pre-registered,True,False,1.0,curated(base code),IGME; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DYN.1019,CHILDMORT10TO19,CHILDMORT10TO19,pre-registered,True,False,1.0,curated,IGME
+WB_HNP,SH.DYN.1019.FE,CHILDMORT10TO19,CHILDMORT10TO19,pre-registered,True,False,1.0,curated(base code),IGME; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DYN.1019.MA,CHILDMORT10TO19,CHILDMORT10TO19,pre-registered,True,False,1.0,curated(base code),IGME; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_HNP,SH.DYN.STLB,WHOSIS_000014,WHOSIS_000014,pre-registered,True,False,1.0,curated,stillbirth rate
+WB_HNP,SH.HIV.TOTL,HIV_0000000001,HIV_0000000001,pre-registered,True,False,1.0,curated,UNAIDS PLHIV
+WB_HNP,SH.IMM.HIB3,WHS4_129,WHS4_129,pre-registered,True,False,1.0,curated,WUENIC Hib3
+WB_HNP,SH.IMM.IBCG,WHS4_543,WHS4_543,pre-registered,True,False,1.0,curated,WUENIC BCG
+WB_HNP,SH.IMM.MEA2,MCV2,MCV2,pre-registered,True,False,1.0,curated,WUENIC MCV2
+WB_HNP,SH.STA.ANV4.ZS,WHS4_154,WHS4_154,pre-registered,True,False,1.0,curated,
+WB_WDI,EG.CFT.ACCS.RU.ZS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,pre-registered,False,False,1.0,curated(base code),WHO household energy DB; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,EG.CFT.ACCS.UR.ZS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,pre-registered,False,False,1.0,curated(base code),WHO household energy DB; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,EG.CFT.ACCS.ZS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,pre-registered,False,False,1.0,curated,WHO household energy DB
+WB_WDI,SH.ANM.ALLW.ZS,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.ANM.CHLD.ZS,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.ANM.NPRG.ZS,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.DTH.1014,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,pre-registered,True,False,1.0,curated,IGME
+WB_WDI,SH.DTH.IMRT,CM_02,CM_02,pre-registered,True,False,1.0,curated,IGME infant deaths (number)
+WB_WDI,SH.DTH.MORT,CM_01,CM_01,pre-registered,True,False,1.0,curated,IGME under-five deaths (number)
+WB_WDI,SH.DTH.NMRT,CM_03,CM_03,pre-registered,True,False,1.0,curated,IGME neonatal deaths (number)
+WB_WDI,SH.DYN.1014,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,pre-registered,True,False,1.0,curated,IGME
+WB_WDI,SH.DYN.AIDS.FE.ZS,MDG_0000000029,MDG_0000000029,pre-registered,True,False,1.0,curated(base code),UNAIDS; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.DYN.AIDS.ZS,MDG_0000000029,MDG_0000000029,pre-registered,True,False,1.0,curated,UNAIDS
+WB_WDI,SH.DYN.MORT,MDG_0000000007,MDG_0000000007,pre-registered,True,False,1.0,curated,UN IGME U5MR
+WB_WDI,SH.DYN.MORT.FE,MDG_0000000007,MDG_0000000007,pre-registered,True,False,1.0,curated(base code),UN IGME U5MR; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.DYN.MORT.MA,MDG_0000000007,MDG_0000000007,pre-registered,True,False,1.0,curated(base code),UN IGME U5MR; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.DYN.NCOM.FE.ZS,NCDMORT3070,NCDMORT3070,pre-registered,True,False,1.0,curated(base code),variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.DYN.NCOM.MA.ZS,NCDMORT3070,NCDMORT3070,pre-registered,True,False,1.0,curated(base code),variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.DYN.NCOM.ZS,NCDMORT3070,NCDMORT3070,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.DYN.NMRT,WHOSIS_000003,WHOSIS_000003,pre-registered,True,False,1.0,curated,UN IGME NMR
+WB_WDI,SH.H2O.BASW.RU.ZS,WSH_WATER_BASIC,WSH_WATER_BASIC,pre-registered,True,False,1.0,curated(base code),JMP; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.H2O.BASW.UR.ZS,WSH_WATER_BASIC,WSH_WATER_BASIC,pre-registered,True,False,1.0,curated(base code),JMP; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.H2O.BASW.ZS,WSH_WATER_BASIC,WSH_WATER_BASIC,pre-registered,True,False,1.0,curated,JMP
+WB_WDI,SH.H2O.SMDW.RU.ZS,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,pre-registered,True,False,1.0,curated(base code),JMP; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.H2O.SMDW.UR.ZS,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,pre-registered,True,False,1.0,curated(base code),JMP; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.H2O.SMDW.ZS,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,pre-registered,True,False,1.0,curated,JMP
+WB_WDI,SH.HIV.ARTC.ZS,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,pre-registered,True,False,1.0,curated,UNAIDS
+WB_WDI,SH.HIV.INCD.TL,HIV_0000000026,HIV_0000000026,pre-registered,True,False,1.0,curated,UNAIDS new infections
+WB_WDI,SH.HIV.INCD.TL.P3,SDGHIV,SDGHIV,pre-registered,True,False,1.0,curated,UNAIDS
+WB_WDI,SH.HIV.INCD.YG.P3,SDGHIV1524,SDGHIV1524,pre-registered,True,False,1.0,curated,UNAIDS
+WB_WDI,SH.IMM.HEPB,WHS4_117,WHS4_117,pre-registered,True,False,1.0,curated,WUENIC HepB3
+WB_WDI,SH.IMM.IDPT,WHS4_100,WHS4_100,pre-registered,True,False,1.0,curated,WUENIC DTP3
+WB_WDI,SH.IMM.MEAS,WHS8_110,WHS8_110,pre-registered,True,False,1.0,curated,WUENIC MCV1
+WB_WDI,SH.MED.NUMW.P3,HWF_0006,HWF_0006,pre-registered,True,False,10.0,curated,"UNIT: WB per 1,000 vs GHO per 10,000 (x10)"
+WB_WDI,SH.MED.PHYS.ZS,HWF_0001,HWF_0001,pre-registered,True,False,10.0,curated,"UNIT: WB per 1,000 vs GHO per 10,000 (x10)"
+WB_WDI,SH.MLR.INCD.P3,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,pre-registered,True,False,1.0,curated,also SDGMALARIA
+WB_WDI,SH.MMR.DTHS,MORT_MATERNALNUM,MORT_MATERNALNUM,pre-registered,True,False,1.0,curated,MMEIG maternal deaths
+WB_WDI,SH.PRG.ANEM,NUTRITION_ANAEMIA_PREGNANT_PREV,NUTRITION_ANAEMIA_PREGNANT_PREV,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.STA.AIRP.FE.P5,SDGAIRBODA,SDGAIRBODA,pre-registered,True,False,1.0,curated(base code),age-standardized; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.AIRP.MA.P5,SDGAIRBODA,SDGAIRBODA,pre-registered,True,False,1.0,curated(base code),age-standardized; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.AIRP.P5,SDGAIRBODA,SDGAIRBODA,pre-registered,True,False,1.0,curated,age-standardized
+WB_WDI,SH.STA.ANVC.ZS,WHS4_111,WHS4_111,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.STA.BASS.RU.ZS,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,pre-registered,True,False,1.0,curated(base code),JMP; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.BASS.UR.ZS,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,pre-registered,True,False,1.0,curated(base code),JMP; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.BASS.ZS,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,pre-registered,True,False,1.0,curated,JMP
+WB_WDI,SH.STA.BRTC.ZS,MDG_0000000025,MDG_0000000025,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.STA.FGMS.ZS,SH_STA_FGMS,SH_STA_FGMS,pre-registered,True,False,1.0,curated,UNICEF
+WB_WDI,SH.STA.HYGN.RU.ZS,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,pre-registered,True,False,1.0,curated(base code),JMP; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.HYGN.UR.ZS,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,pre-registered,True,False,1.0,curated(base code),JMP; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.HYGN.ZS,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,pre-registered,True,False,1.0,curated,JMP
+WB_WDI,SH.STA.MALN.FE.ZS,NUTRITION_WA_2,NUTRITION_WA_2,pre-registered,True,False,1.0,curated(base code),JME survey-based underweight; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.MALN.MA.ZS,NUTRITION_WA_2,NUTRITION_WA_2,pre-registered,True,False,1.0,curated(base code),JME survey-based underweight; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.MALN.ZS,NUTRITION_WA_2,NUTRITION_WA_2,pre-registered,True,False,1.0,curated,JME survey-based underweight
+WB_WDI,SH.STA.MMRT,MDG_0000000026,MDG_0000000026,pre-registered,True,False,1.0,curated,MMEIG modelled MMR
+WB_WDI,SH.STA.ODFC.RU.ZS,WSH_SANITATION_OD,WSH_SANITATION_OD,pre-registered,True,False,1.0,curated(base code),JMP; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.ODFC.UR.ZS,WSH_SANITATION_OD,WSH_SANITATION_OD,pre-registered,True,False,1.0,curated(base code),JMP; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.ODFC.ZS,WSH_SANITATION_OD,WSH_SANITATION_OD,pre-registered,True,False,1.0,curated,JMP
+WB_WDI,SH.STA.OWGH.FE.ZS,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,pre-registered,True,False,1.0,curated(base code),JME survey-based; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.OWGH.MA.ZS,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,pre-registered,True,False,1.0,curated(base code),JME survey-based; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.OWGH.ME.FE.ZS,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,pre-registered,True,False,1.0,curated(base code),JME model-based; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.OWGH.ME.MA.ZS,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,pre-registered,True,False,1.0,curated(base code),JME model-based; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.OWGH.ME.ZS,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,pre-registered,True,False,1.0,curated,JME model-based
+WB_WDI,SH.STA.OWGH.ZS,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,pre-registered,True,False,1.0,curated,JME survey-based
+WB_WDI,SH.STA.POIS.P5,SDGPOISON,SDGPOISON,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.STA.POIS.P5.FE,SDGPOISON,SDGPOISON,pre-registered,True,False,1.0,curated(base code),variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.POIS.P5.MA,SDGPOISON,SDGPOISON,pre-registered,True,False,1.0,curated(base code),variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.SMSS.RU.ZS,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,pre-registered,True,False,1.0,curated(base code),JMP; variant RU -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.SMSS.UR.ZS,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,pre-registered,True,False,1.0,curated(base code),JMP; variant UR -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.SMSS.ZS,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,pre-registered,True,False,1.0,curated,JMP
+WB_WDI,SH.STA.STNT.FE.ZS,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,pre-registered,True,False,1.0,curated(base code),JME survey-based; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.STNT.MA.ZS,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,pre-registered,True,False,1.0,curated(base code),JME survey-based; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.STNT.ME.FE.ZS,NUTSTUNTINGPREV,NUTSTUNTINGPREV,pre-registered,True,False,1.0,curated(base code),JME model-based; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.STNT.ME.MA.ZS,NUTSTUNTINGPREV,NUTSTUNTINGPREV,pre-registered,True,False,1.0,curated(base code),JME model-based; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.STNT.ME.ZS,NUTSTUNTINGPREV,NUTSTUNTINGPREV,pre-registered,True,False,1.0,curated,JME model-based
+WB_WDI,SH.STA.STNT.ZS,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,pre-registered,True,False,1.0,curated,JME survey-based
+WB_WDI,SH.STA.SUIC.FE.P5,SDGSUICIDE,SDGSUICIDE,pre-registered,True,False,1.0,curated(base code),crude rate; MH_12 is age-standardized; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.SUIC.MA.P5,SDGSUICIDE,SDGSUICIDE,pre-registered,True,False,1.0,curated(base code),crude rate; MH_12 is age-standardized; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.SUIC.P5,SDGSUICIDE,SDGSUICIDE,pre-registered,True,False,1.0,curated,crude rate; MH_12 is age-standardized
+WB_WDI,SH.STA.TRAF.P5,RS_198,RS_198,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.STA.WASH.P5,SDGWSHBOD,SDGWSHBOD,pre-registered,True,False,1.0,curated,
+WB_WDI,SH.STA.WAST.FE.ZS,NUTRITION_WH_2,NUTRITION_WH_2,pre-registered,True,False,1.0,curated(base code),JME survey-based; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.WAST.MA.ZS,NUTRITION_WH_2,NUTRITION_WH_2,pre-registered,True,False,1.0,curated(base code),JME survey-based; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SH.STA.WAST.ZS,NUTRITION_WH_2,NUTRITION_WH_2,pre-registered,True,False,1.0,curated,JME survey-based
+WB_WDI,SH.TBS.INCD,MDG_0000000020,MDG_0000000020,pre-registered,True,False,1.0,curated,WHO GTB incidence
+WB_WDI,SH.VAC.TTNS.ZS,WHS4_128,WHS4_128,pre-registered,True,False,1.0,curated,PAB
+WB_WDI,SH.XPD.CHEX.GD.ZS,GHED_CHEGDP_SHA2011,GHED_CHEGDP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.CHEX.PC.CD,GHED_CHE_pc_US_SHA2011,GHED_CHE_pc_US_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.CHEX.PP.CD,GHED_CHE_pc_PPP_SHA2011,GHED_CHE_pc_PPP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.EHEX.CH.ZS,GHED_EXTCHE_SHA2011,GHED_EXTCHE_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.EHEX.PC.CD,GHED_EXT_pc_US_SHA2011,GHED_EXT_pc_US_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.EHEX.PP.CD,GHED_EXT_pc_PPP_SHA2011,GHED_EXT_pc_PPP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.GHED.CH.ZS,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.GHED.GD.ZS,GHED_GGHE-DGDP_SHA2011,GHED_GGHE-DGDP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.GHED.GE.ZS,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.GHED.PC.CD,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.GHED.PP.CD,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.OOPC.CH.ZS,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.OOPC.PC.CD,GHED_OOP_pc_US_SHA2011,GHED_OOP_pc_US_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.OOPC.PP.CD,GHED_OOP_pc_PPP_SHA2011,GHED_OOP_pc_PPP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.PVTD.CH.ZS,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.PVTD.PC.CD,GHED_PVT-D_pc_US_SHA2011,GHED_PVT-D_pc_US_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH.XPD.PVTD.PP.CD,GHED_PVT-D_pc_PPP_SHA2011,GHED_PVT-D_pc_PPP_SHA2011,pre-registered,True,False,1.0,curated,GHED
+WB_WDI,SH_UHC_SCI,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,pre-registered,True,False,1.0,curated,
+WB_WDI,SH_UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,pre-registered,True,False,1.0,curated,
+WB_WDI,SH_UHC_SCI_ID,UHC_SCI_INFECT,UHC_SCI_INFECT,pre-registered,True,False,1.0,curated,
+WB_WDI,SH_UHC_SCI_NCD,UHC_SCI_NCD,UHC_SCI_NCD,pre-registered,True,False,1.0,curated,
+WB_WDI,SH_UHC_SCI_RMNCH,UHC_SCI_RMNCH,UHC_SCI_RMNCH,pre-registered,True,False,1.0,curated,
+WB_WDI,SP.DYN.IMRT.FE.IN,MDG_0000000001,MDG_0000000001,pre-registered,True,False,1.0,curated(base code),UN IGME IMR; variant FE -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SP.DYN.IMRT.IN,MDG_0000000001,MDG_0000000001,pre-registered,True,False,1.0,curated,UN IGME IMR
+WB_WDI,SP.DYN.IMRT.MA.IN,MDG_0000000001,MDG_0000000001,pre-registered,True,False,1.0,curated(base code),UN IGME IMR; variant MA -> filter GHO SEX/RESIDENCE dim
+WB_WDI,SP.M15.2024.FE.ZS,SP_DYN_MRBF15,SP_DYN_MRBF15,pre-registered,True,False,1.0,curated,UNICEF
+WB_WDI,SP.M18.2024.FE.ZS,SP_DYN_MRBF18,SP_DYN_MRBF18,pre-registered,True,False,1.0,curated,UNICEF

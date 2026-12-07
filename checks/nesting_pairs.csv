@@ -1,0 +1,85 @@
+pair_id,check,kind,sub_indicator,sup_indicator,dim_type,sub_dim_value,sup_dim_value,scale_sub,sub_label,sup_label,rationale
+sev_wasting_model_prev,B5,indicator,NUTSEVWASTINGPREV,NUTWASTINGPREV,,,,1,severe wasting % (model),wasting % (model),severe wasting (WHZ<-3SD) is a subset of wasting (WHZ<-2SD)
+sev_wasting_model_num,B5,indicator,NUTSEVWASTINGNUM,NUTWASTINGNUM,,,,1,severe wasting numbers (millions),wasting numbers (millions),severe wasting (WHZ<-3SD) is a subset of wasting (WHZ<-2SD)
+sev_wasting_survey,B5,indicator,NUTRITION_WH_3,NUTRITION_WH_2,,,,1,severe wasting % (survey WHZ<-3SD),wasting % (survey WHZ<-2SD),WHZ<-3SD is a subset of WHZ<-2SD in the same survey
+obesity_overweight_adult_agestd,B5,indicator,NCD_BMI_30A,NCD_BMI_25A,,,,1,obesity BMI>=30 % (age-std),overweight BMI>=25 % (age-std),BMI>=30 is a subset of BMI>=25 (same standard population)
+obesity_overweight_adult_crude,B5,indicator,NCD_BMI_30C,NCD_BMI_25C,,,,1,obesity BMI>=30 % (crude),overweight BMI>=25 % (crude),BMI>=30 is a subset of BMI>=25
+obesity_overweight_child_crude,B5,indicator,NCD_BMI_PLUS2C,NCD_BMI_PLUS1C,,,,1,obesity BMI-for-age >+2SD %,overweight BMI-for-age >+1SD %,>+2SD is a subset of >+1SD
+lead_children_10_vs_5,B5,indicator,LEAD_2,LEAD_1,,,,1,children blood lead >10ug/dl,children blood lead >5ug/dl,>10ug/dl is a subset of >5ug/dl
+lead_adults_10_vs_5,B5,indicator,LEAD_4,LEAD_3,,,,1,adults blood lead >10ug/dl,adults blood lead >5ug/dl,>10ug/dl is a subset of >5ug/dl
+catastrophic_25_vs_10_sh,B5,indicator,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,,,,1,health spending >25% of budget (% est.),health spending >10% of budget (% est.),>25% of budget is a subset of >10% of budget
+catastrophic_25_vs_10_million,B5,indicator,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,,,,1,health spending >25% of budget (millions),health spending >10% of budget (millions),>25% of budget is a subset of >10% of budget
+catastrophic_25_vs_10_pop,B5,indicator,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_10_POP,,,,1,health spending >25% of budget (% reported),health spending >10% of budget (% reported),>25% of budget is a subset of >10% of budget
+yth_daily_vs_curr_cig,B5,indicator,Yth_daily_cig_smoking,Yth_curr_cig_smoking,,,,1,adolescent daily cigarette smoking %,adolescent current cigarette smoking %,daily users are a subset of current users
+yth_daily_vs_curr_tobsmk,B5,indicator,Yth_daily_tob_smoking,Yth_curr_tob_smoking,,,,1,adolescent daily tobacco smoking %,adolescent current tobacco smoking %,daily users are a subset of current users
+yth_daily_vs_curr_tobuse,B5,indicator,Yth_daily_tob_use,Yth_curr_tob_use,,,,1,adolescent daily tobacco use %,adolescent current tobacco use %,daily users are a subset of current users
+yth_daily_vs_curr_smokeless,B5,indicator,Yth_daily_smokeless,Yth_curr_smokeless,,,,1,adolescent daily smokeless tobacco %,adolescent current smokeless tobacco %,daily users are a subset of current users
+yth_daily_vs_curr_ecig,B5,indicator,Yth_daily_e-cig,Yth_curr_e-cig,,,,1,adolescent daily e-cigarette use %,adolescent current e-cigarette use %,daily users are a subset of current users
+anaemia_severity_children_num,B5,dim,NUTRITION_ANAEMIA_CHILDREN_NUM,NUTRITION_ANAEMIA_CHILDREN_NUM,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+anaemia_severity_children_prev,B5,dim,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+anaemia_severity_pregnant_num,B5,dim,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_PREGNANT_NUM,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+anaemia_severity_pregnant_prev,B5,dim,NUTRITION_ANAEMIA_PREGNANT_PREV,NUTRITION_ANAEMIA_PREGNANT_PREV,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+anaemia_severity_nonpregnant_num,B5,dim,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_NONPREGNANT_NUM,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+anaemia_severity_nonpregnant_prev,B5,dim,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+anaemia_severity_repro_prev,B5,dim,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,SEVERITY,*,SEVERITY_TOTAL,1,anaemia of one severity level,anaemia total,mild/moderate/severe are subsets of total anaemia
+nmr_imr,B4,indicator,WHOSIS_000003,MDG_0000000001,,,,1,neonatal mortality rate (per 1000 live births),infant mortality rate (per 1000 live births),dying in first 28 days is a subset of dying before age 1 (same live-birth denominator)
+imr_u5mr,B4,indicator,MDG_0000000001,MDG_0000000007,,,,1,infant mortality rate (per 1000 live births),under-five mortality rate (per 1000 live births),dying before age 1 is a subset of dying before age 5
+neonatal_infant_deaths,B4,indicator,CM_03,CM_02,,,,1,number of neonatal deaths,number of infant deaths,neonatal deaths are a subset of infant deaths
+infant_u5_deaths,B4,indicator,CM_02,CM_01,,,,1,number of infant deaths,number of under-five deaths,infant deaths are a subset of under-five deaths
+deaths_5to9_vs_5to14,B4,indicator,CM_04,CHILDDEATH5TO14,,,,1,deaths ages 5-9,deaths ages 5-14,ages 5-9 are a subset of ages 5-14
+deaths_10to14_vs_5to14,B4,indicator,CHILDMORT_DEATHS_10TO14,CHILDDEATH5TO14,,,,1,deaths ages 10-14,deaths ages 5-14,ages 10-14 are a subset of ages 5-14
+hale_le_birth,B4,indicator,WHOSIS_000002,WHOSIS_000001,,,,1,HALE at birth (years),life expectancy at birth (years),healthy life years are a subset of total life years (HALE <= LE by construction)
+hale_le_60,B4,indicator,WHOSIS_000007,WHOSIS_000015,,,,1,HALE at 60 (years),life expectancy at 60 (years),HALE <= LE by construction
+yll_daly_num,B4,indicator,GHE_YLLNUM,GHE_DALYNUM,,,,1,YLLs,DALYs,DALY = YLL + YLD with YLL>=0 and YLD>=0
+yld_daly_num,B4,indicator,GHE_YLDNUM,GHE_DALYNUM,,,,1,YLDs,DALYs,DALY = YLL + YLD with YLL>=0 and YLD>=0
+yll_daly_rate,B4,indicator,GHE_YLLRATE,GHE_DALYRATE,,,,1,YLL rate per 100 000,DALY rate per 100 000,DALY = YLL + YLD (same population denominator)
+yld_daly_rate,B4,indicator,GHE_YLDRATE,GHE_DALYRATE,,,,1,YLD rate per 100 000,DALY rate per 100 000,DALY = YLL + YLD (same population denominator)
+hyp_control_treat_crude,B4,indicator,NCD_HYP_CONTROL_C,NCD_HYP_TREATMENT_C,,,,1,controlled hypertension % (crude),treated hypertension % (crude),effective treatment (controlled) is a subset of treated; same denominator (adults 30-79 with hypertension)
+hyp_treat_diag_crude,B4,indicator,NCD_HYP_TREATMENT_C,NCD_HYP_DIAGNOSIS_C,,,,1,treated hypertension % (crude),diagnosed hypertension % (crude),treated is a subset of diagnosed; same denominator
+hyp_control_treat_agestd,B4,indicator,NCD_HYP_CONTROL_A,NCD_HYP_TREATMENT_A,,,,1,controlled hypertension % (age-std),treated hypertension % (age-std),subset with same standard population
+hyp_treat_diag_agestd,B4,indicator,NCD_HYP_TREATMENT_A,NCD_HYP_DIAGNOSIS_A,,,,1,treated hypertension % (age-std),diagnosed hypertension % (age-std),subset with same standard population
+cig_vs_smk_prev,B4,indicator,M_Est_cig_curr,M_Est_smk_curr,,,,1,current cigarette smoking %,current tobacco smoking %,cigarette smokers are a subset of tobacco smokers
+smk_vs_tob_prev,B4,indicator,M_Est_smk_curr,M_Est_tob_curr,,,,1,current tobacco smoking %,current tobacco use %,tobacco smokers are a subset of tobacco users
+cig_vs_smk_prev_std,B4,indicator,M_Est_cig_curr_std,M_Est_smk_curr_std,,,,1,current cigarette smoking % (age-std),current tobacco smoking % (age-std),subset with same standard population
+smk_vs_tob_prev_std,B4,indicator,M_Est_smk_curr_std,M_Est_tob_curr_std,,,,1,current tobacco smoking % (age-std),current tobacco use % (age-std),subset with same standard population
+cig_vs_smk_users,B4,indicator,M_Est_cig_curr_users,M_Est_smk_curr_users,,,,1,number of current cigarette smokers,number of current tobacco smokers,cigarette smokers are a subset of tobacco smokers
+smk_vs_tob_users,B4,indicator,M_Est_smk_curr_users,M_Est_tob_curr_users,,,,1,number of current tobacco smokers,number of current tobacco users,tobacco smokers are a subset of tobacco users
+yth_cig_vs_tobsmk,B4,indicator,Yth_curr_cig_smoking,Yth_curr_tob_smoking,,,,1,adolescent current cigarette smoking %,adolescent current tobacco smoking %,cigarette smokers are a subset of tobacco smokers
+yth_tobsmk_vs_tobuse,B4,indicator,Yth_curr_tob_smoking,Yth_curr_tob_use,,,,1,adolescent current tobacco smoking %,adolescent current tobacco use %,tobacco smokers are a subset of tobacco users
+yth_smokeless_vs_tobuse,B4,indicator,Yth_curr_smokeless,Yth_curr_tob_use,,,,1,adolescent current smokeless tobacco %,adolescent current tobacco use %,smokeless users are a subset of tobacco users
+alc_dependence_vs_aud,B4,indicator,SA_0000001744,SA_0000001745,,,,1,alcohol dependence prevalence %,alcohol use disorders prevalence %,alcohol dependence is a subset of alcohol use disorders
+anaemia_pregnant_vs_repro_num,B4,indicator,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,,,,1,pregnant women with anaemia (thousands),women 15-49 with anaemia (thousands),pregnant women 15-49 are a subset of women 15-49
+anaemia_nonpregnant_vs_repro_num,B4,indicator,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,,,,1,non-pregnant women with anaemia (thousands),women 15-49 with anaemia (thousands),non-pregnant women 15-49 are a subset of women 15-49
+tb_inc_hiv_vs_all_num,B4,indicator,TB_e_inc_tbhiv_num,TB_e_inc_num,,,,1,incident TB cases HIV-positive,incident TB cases (all),HIV-positive incident cases are a subset of all incident cases
+tb_inc_hiv_vs_all_rate,B4,indicator,TB_e_inc_tbhiv_100k,MDG_0000000020,,,,1,TB incidence HIV-positive per 100 000,TB incidence per 100 000,subset with same population denominator
+tb_inc_014_vs_all,B4,indicator,TB_e_inc_num_014,TB_e_inc_num,,,,1,incident TB cases ages 0-14,incident TB cases (all),children 0-14 are a subset of all ages
+tb_inc_rr_vs_all,B4,indicator,TB_e_inc_rr_num,TB_e_inc_num,,,,1,RR-TB incident cases,incident TB cases (all),rifampicin-resistant TB cases are a subset of all TB cases
+malaria_pf_vs_indig,B4,indicator,MALARIA_PF_INDIG,MALARIA_INDIG,,,,1,indigenous P. falciparum cases,indigenous malaria cases,P. falciparum cases are a subset of all indigenous cases
+malaria_pv_vs_indig,B4,indicator,MALARIA_PV_INDIG,MALARIA_INDIG,,,,1,indigenous P. vivax cases,indigenous malaria cases,P. vivax cases are a subset of all indigenous cases
+malaria_micr_pos_vs_test,B4,indicator,MALARIA_MICR_POS,MALARIA_MICR_TEST,,,,1,malaria positives by microscopy,suspects examined by microscopy,positives are a subset of those examined
+malaria_rdt_pos_vs_test,B4,indicator,MALARIA_RDT_POS,MALARIA_RDT_TEST,,,,1,malaria positives by RDT,suspects examined by RDT,positives are a subset of those examined
+malaria_conf_vs_total,B4,indicator,MALARIA_CONF_CASES,MALARIA_TOTAL_CASES,,,,1,confirmed malaria cases,total malaria cases (presumed + confirmed),confirmed cases are a component of the total
+malaria_pres_vs_total,B4,indicator,MALARIA_PRES_CASES,MALARIA_TOTAL_CASES,,,,1,presumed malaria cases,total malaria cases (presumed + confirmed),presumed cases are a component of the total
+hiv_pregnant_vs_plhiv,B4,indicator,HIV_0000000020,HIV_0000000001,,,,1,pregnant women living with HIV,people living with HIV,pregnant women living with HIV are a subset of all PLHIV
+hiv_children_art_vs_all_art,B4,indicator,HIV_0000000011,HIV_0000000009,,,,1,children receiving ART (reported),people receiving ART (reported),children on ART are a subset of all people on ART
+ghe_cause_vs_all_yllnum,B4,dim,GHE_YLLNUM,GHE_YLLNUM,GHECAUSES,*,GHECAUSES_GHE000,1,YLLs for one cause,YLLs all causes,any single cause <= all causes
+ghe_cause_vs_all_yldnum,B4,dim,GHE_YLDNUM,GHE_YLDNUM,GHECAUSES,*,GHECAUSES_GHE000,1,YLDs for one cause,YLDs all causes,any single cause <= all causes
+ghe_cause_vs_all_dalynum,B4,dim,GHE_DALYNUM,GHE_DALYNUM,GHECAUSES,*,GHECAUSES_GHE000,1,DALYs for one cause,DALYs all causes,any single cause <= all causes
+ghe_cause_vs_all_yllrate,B4,dim,GHE_YLLRATE,GHE_YLLRATE,GHECAUSES,*,GHECAUSES_GHE000,1,YLL rate for one cause,YLL rate all causes,any single cause <= all causes (same denominator)
+ghe_cause_vs_all_yldrate,B4,dim,GHE_YLDRATE,GHE_YLDRATE,GHECAUSES,*,GHECAUSES_GHE000,1,YLD rate for one cause,YLD rate all causes,any single cause <= all causes (same denominator)
+ghe_cause_vs_all_dalyrate,B4,dim,GHE_DALYRATE,GHE_DALYRATE,GHECAUSES,*,GHECAUSES_GHE000,1,DALY rate for one cause,DALY rate all causes,any single cause <= all causes (same denominator)
+mort600_cause_vs_all,B4,dim,MORT_600,MORT_600,GHECAUSES,*,GHECAUSES_GHE000,1,projected deaths for one cause,projected deaths all causes,any single cause <= all causes
+mort700_cause_vs_all,B4,dim,MORT_700,MORT_700,GHECAUSES,*,GHECAUSES_GHE000,1,projected death rate for one cause,projected death rate all causes,any single cause <= all causes (same denominator)
+ncdmortpercent_cause_vs_all,B4,dim,NCDMORTPERCENT,NCDMORTPERCENT,GHECAUSES,*,GHECAUSES_GHE000,1,% of deaths from one cause group,% of deaths all causes,share of one cause <= share of all causes
+air_cause_vs_total_11,B4,dim,AIR_11,AIR_11,GHECAUSE,*,GHECAUSE_GHE000000,1,HAP-attributable deaths one cause,HAP-attributable deaths total,attributable deaths for one cause <= total attributable deaths
+air_cause_vs_total_35,B4,dim,AIR_35,AIR_35,GHECAUSE,*,GHECAUSE_GHE000000,1,joint air pollution deaths one cause,joint air pollution deaths total,attributable deaths for one cause <= total
+air_cause_vs_total_41,B4,dim,AIR_41,AIR_41,GHECAUSE,*,GHECAUSE_GHE000000,1,ambient air pollution deaths one cause,ambient air pollution deaths total,attributable deaths for one cause <= total
+air_cause_vs_total_42,B4,dim,AIR_42,AIR_42,GHECAUSE,*,GHECAUSE_GHE000000,1,ambient AP death rate one cause,ambient AP death rate total,age-standardised rate for one cause <= total (same standard)
+air_cause_vs_total_52,B4,dim,AIR_52,AIR_52,GHECAUSE,*,GHECAUSE_GHE000000,1,HAP death rate one cause,HAP death rate total,age-standardised rate for one cause <= total (same standard)
+air_cause_vs_total_15,B4,dim,AIR_15,AIR_15,GHECAUSE,*,GHECAUSE_GHE000000,1,AIR_15 one cause,AIR_15 total,attributable burden for one cause <= total
+air_cause_vs_total_39,B4,dim,AIR_39,AIR_39,GHECAUSE,*,GHECAUSE_GHE000000,1,AIR_39 one cause,AIR_39 total,attributable burden for one cause <= total
+air_cause_vs_total_7,B4,dim,AIR_7,AIR_7,GHECAUSE,*,GHECAUSE_GHE000000,1,AIR_7 one cause,AIR_7 total,attributable burden for one cause <= total
+air_cause_vs_total_60,B4,dim,AIR_60,AIR_60,GHECAUSE,*,GHECAUSE_GHE000000,1,AIR_60 one cause,AIR_60 total,attributable burden for one cause <= total
+air_cause_vs_total_62,B4,dim,AIR_62,AIR_62,GHECAUSE,*,GHECAUSE_GHE000000,1,AIR_62 one cause,AIR_62 total,attributable burden for one cause <= total
+air_cause_vs_total_90,B4,dim,AIR_90,AIR_90,GHECAUSE,*,GHECAUSE_GHE000000,1,AIR_90 one cause,AIR_90 total,attributable burden for one cause <= total
+air_cause_vs_total_sdgairboda,B4,dim,SDGAIRBODA,SDGAIRBODA,GHECAUSE,*,GHECAUSE_GHE000000,1,SDGAIRBODA one cause,SDGAIRBODA total,attributable burden for one cause <= total

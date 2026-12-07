@@ -1,0 +1,371 @@
+{
+ "indicators_with_records": 2489,
+ "indicators_with_numeric_values": 1280,
+ "unit_class_counts_with_records": {
+  "unclassified": 1330,
+  "percent": 394,
+  "count": 283,
+  "per_n": 240,
+  "currency": 50,
+  "signed_or_change": 46,
+  "index": 34,
+  "per_capita_mean": 34,
+  "mean": 23,
+  "proportion": 19,
+  "prevalence": 14,
+  "rate": 8,
+  "percent_ratio": 4,
+  "years": 4,
+  "rank": 3,
+  "lifetable_radix": 2,
+  "probability": 1
+ },
+ "unclassified_with_records": 1330,
+ "unclassified_with_numeric": 212,
+ "no_A3_domain_with_numeric": 371,
+ "not_in_B2_B6_with_numeric": 576,
+ "not_in_B3_with_numeric": 1021,
+ "A3_indicators_checked": 909,
+ "B2_B6_indicators_checked": 704,
+ "B3_indicators_checked": 259,
+ "archived_with_records": 148,
+ "pair_stats": {
+  "air_cause_vs_total_35": {
+   "n_compared": 2865,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_42": {
+   "n_compared": 2880,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_11": {
+   "n_compared": 2865,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_39": {
+   "n_compared": 3056,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_41": {
+   "n_compared": 2880,
+   "n_flags": 0
+  },
+  "mort700_cause_vs_all": {
+   "n_compared": 174270,
+   "n_flags": 0
+  },
+  "mort600_cause_vs_all": {
+   "n_compared": 174270,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_52": {
+   "n_compared": 2865,
+   "n_flags": 0
+  },
+  "ghe_cause_vs_all_yllnum": {
+   "n_compared": 208810,
+   "n_flags": 0
+  },
+  "ghe_cause_vs_all_yllrate": {
+   "n_compared": 164850,
+   "n_flags": 0
+  },
+  "ghe_cause_vs_all_yldnum": {
+   "n_compared": 208810,
+   "n_flags": 0
+  },
+  "ghe_cause_vs_all_dalynum": {
+   "n_compared": 127013,
+   "n_flags": 0
+  },
+  "ghe_cause_vs_all_dalyrate": {
+   "n_compared": 160140,
+   "n_flags": 0
+  },
+  "ghe_cause_vs_all_yldrate": {
+   "n_compared": 164850,
+   "n_flags": 768
+  },
+  "air_cause_vs_total_sdgairboda": {
+   "n_compared": 2865,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_15": {
+   "n_compared": 3056,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_60": {
+   "n_compared": 6064,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_62": {
+   "n_compared": 3056,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_7": {
+   "n_compared": 2880,
+   "n_flags": 0
+  },
+  "air_cause_vs_total_90": {
+   "n_compared": 2880,
+   "n_flags": 0
+  },
+  "anaemia_severity_repro_prev": {
+   "n_compared": 216,
+   "n_flags": 0
+  },
+  "anaemia_severity_nonpregnant_prev": {
+   "n_compared": 12120,
+   "n_flags": 0
+  },
+  "anaemia_severity_pregnant_num": {
+   "n_compared": 12120,
+   "n_flags": 0
+  },
+  "ncdmortpercent_cause_vs_all": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "anaemia_severity_nonpregnant_num": {
+   "n_compared": 12120,
+   "n_flags": 0
+  },
+  "anaemia_severity_children_num": {
+   "n_compared": 12120,
+   "n_flags": 0
+  },
+  "anaemia_severity_children_prev": {
+   "n_compared": 12120,
+   "n_flags": 0
+  },
+  "anaemia_severity_pregnant_prev": {
+   "n_compared": 12120,
+   "n_flags": 0
+  },
+  "sev_wasting_model_prev": {
+   "n_compared": 1400,
+   "n_flags": 6
+  },
+  "sev_wasting_model_num": {
+   "n_compared": 1400,
+   "n_flags": 7
+  },
+  "sev_wasting_survey": {
+   "n_compared": 70772,
+   "n_flags": 0
+  },
+  "obesity_overweight_adult_agestd": {
+   "n_compared": 28350,
+   "n_flags": 0
+  },
+  "obesity_overweight_adult_crude": {
+   "n_compared": 28350,
+   "n_flags": 0
+  },
+  "obesity_overweight_child_crude": {
+   "n_compared": 85050,
+   "n_flags": 0
+  },
+  "lead_children_10_vs_5": {
+   "n_compared": 8,
+   "n_flags": 0
+  },
+  "lead_adults_10_vs_5": {
+   "n_compared": 8,
+   "n_flags": 0
+  },
+  "catastrophic_25_vs_10_sh": {
+   "n_compared": 216,
+   "n_flags": 0
+  },
+  "catastrophic_25_vs_10_million": {
+   "n_compared": 216,
+   "n_flags": 0
+  },
+  "catastrophic_25_vs_10_pop": {
+   "n_compared": 2246,
+   "n_flags": 2
+  },
+  "yth_daily_vs_curr_cig": {
+   "n_compared": 81,
+   "n_flags": 0
+  },
+  "yth_daily_vs_curr_tobsmk": {
+   "n_compared": 18,
+   "n_flags": 0
+  },
+  "yth_daily_vs_curr_tobuse": {
+   "n_compared": 6,
+   "n_flags": 0
+  },
+  "yth_daily_vs_curr_smokeless": {
+   "n_compared": 6,
+   "n_flags": 0
+  },
+  "yth_daily_vs_curr_ecig": {
+   "n_compared": 31,
+   "n_flags": 0
+  },
+  "nmr_imr": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "imr_u5mr": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "neonatal_infant_deaths": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "infant_u5_deaths": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "deaths_5to9_vs_5to14": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "deaths_10to14_vs_5to14": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "hale_le_birth": {
+   "n_compared": 14112,
+   "n_flags": 0
+  },
+  "hale_le_60": {
+   "n_compared": 14112,
+   "n_flags": 0
+  },
+  "yll_daly_num": {
+   "n_compared": 208047,
+   "n_flags": 213
+  },
+  "yld_daly_num": {
+   "n_compared": 208047,
+   "n_flags": 374
+  },
+  "yll_daly_rate": {
+   "n_compared": 161160,
+   "n_flags": 0
+  },
+  "yld_daly_rate": {
+   "n_compared": 161160,
+   "n_flags": 2
+  },
+  "hyp_control_treat_crude": {
+   "n_compared": 19170,
+   "n_flags": 0
+  },
+  "hyp_treat_diag_crude": {
+   "n_compared": 19170,
+   "n_flags": 0
+  },
+  "hyp_control_treat_agestd": {
+   "n_compared": 19230,
+   "n_flags": 0
+  },
+  "hyp_treat_diag_agestd": {
+   "n_compared": 19230,
+   "n_flags": 0
+  },
+  "cig_vs_smk_prev": {
+   "n_compared": 5511,
+   "n_flags": 1
+  },
+  "smk_vs_tob_prev": {
+   "n_compared": 5511,
+   "n_flags": 0
+  },
+  "cig_vs_smk_prev_std": {
+   "n_compared": 5511,
+   "n_flags": 2
+  },
+  "smk_vs_tob_prev_std": {
+   "n_compared": 5511,
+   "n_flags": 8
+  },
+  "cig_vs_smk_users": {
+   "n_compared": 5709,
+   "n_flags": 17
+  },
+  "smk_vs_tob_users": {
+   "n_compared": 5709,
+   "n_flags": 42
+  },
+  "yth_cig_vs_tobsmk": {
+   "n_compared": 279,
+   "n_flags": 1
+  },
+  "yth_tobsmk_vs_tobuse": {
+   "n_compared": 285,
+   "n_flags": 0
+  },
+  "yth_smokeless_vs_tobuse": {
+   "n_compared": 324,
+   "n_flags": 0
+  },
+  "alc_dependence_vs_aud": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "anaemia_pregnant_vs_repro_num": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "anaemia_nonpregnant_vs_repro_num": {
+   "n_compared": 0,
+   "n_flags": 0
+  },
+  "tb_inc_hiv_vs_all_num": {
+   "n_compared": 4758,
+   "n_flags": 0
+  },
+  "tb_inc_hiv_vs_all_rate": {
+   "n_compared": 4758,
+   "n_flags": 0
+  },
+  "tb_inc_014_vs_all": {
+   "n_compared": 183,
+   "n_flags": 0
+  },
+  "tb_inc_rr_vs_all": {
+   "n_compared": 2013,
+   "n_flags": 0
+  },
+  "malaria_pf_vs_indig": {
+   "n_compared": 1005,
+   "n_flags": 0
+  },
+  "malaria_pv_vs_indig": {
+   "n_compared": 628,
+   "n_flags": 0
+  },
+  "malaria_micr_pos_vs_test": {
+   "n_compared": 957,
+   "n_flags": 0
+  },
+  "malaria_rdt_pos_vs_test": {
+   "n_compared": 832,
+   "n_flags": 0
+  },
+  "malaria_conf_vs_total": {
+   "n_compared": 1047,
+   "n_flags": 0
+  },
+  "malaria_pres_vs_total": {
+   "n_compared": 1047,
+   "n_flags": 0
+  },
+  "hiv_pregnant_vs_plhiv": {
+   "n_compared": 1498,
+   "n_flags": 0
+  },
+  "hiv_children_art_vs_all_art": {
+   "n_compared": 3317,
+   "n_flags": 0
+  }
+ },
+ "n_records": 9520042
+}
