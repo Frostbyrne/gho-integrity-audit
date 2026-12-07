@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite it as below."
+title: "GHO Integrity Audit: errors in WHO's Global Health Observatory API"
+type: dataset
+authors:
+  - family-names: Byrne
+    given-names: James
+doi: "10.5281/zenodo.24943350"
+repository-code: "https://github.com/Frostbyrne/gho-integrity-audit"
+url: "https://frostbyrne.github.io/gho-integrity-audit/"
+version: "1.0.1"
+date-released: "2026-12-07"

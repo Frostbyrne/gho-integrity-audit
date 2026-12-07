@@ -1,5 +1,7 @@
 # GHO Integrity Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943350.svg)](https://doi.org/10.5281/zenodo.24943350)
+
 **We checked all 9,520,042 records in WHO's Global Health Observatory and found 12 confirmed root causes of error, affecting about 130,000 records.** We also checked WHO-sourced data republished by the World Bank, the UN SDG Global Database and Our World in Data, and found no copying errors.
 
 📊 **Report:** https://frostbyrne.github.io/gho-integrity-audit/
