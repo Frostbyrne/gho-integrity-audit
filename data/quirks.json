@@ -1,0 +1,1270 @@
+{
+ "value_string_vs_NumericValue_disagree": {
+  "records": 3483,
+  "indicators": 37,
+  "top": [
+   [
+    "GHE_YLDRATE",
+    827
+   ],
+   [
+    "SA_0000001678",
+    800
+   ],
+   [
+    "SA_0000001676",
+    508
+   ],
+   [
+    "SA_0000001684",
+    258
+   ],
+   [
+    "TOTENV_6",
+    194
+   ],
+   [
+    "TOTENV_5",
+    194
+   ],
+   [
+    "SA_0000001679",
+    164
+   ],
+   [
+    "SA_0000001677",
+    97
+   ],
+   [
+    "SA_0000001686",
+    87
+   ],
+   [
+    "SDGCONFLICT",
+    85
+   ],
+   [
+    "SA_0000001685",
+    54
+   ],
+   [
+    "SA_0000001687",
+    45
+   ],
+   [
+    "PercposANC",
+    42
+   ],
+   [
+    "TOTENV_12",
+    15
+   ],
+   [
+    "TOTENV_11",
+    13
+   ]
+  ]
+ },
+ "value_string_vs_NumericValue_examples": [
+  {
+   "code": "LEAD_4",
+   "Id": 4200437,
+   "Value": "1",
+   "NumericValue": 0.01
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 5246077,
+   "Value": "10",
+   "NumericValue": 0.1
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 4050021,
+   "Value": "12",
+   "NumericValue": 0.12
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 4699106,
+   "Value": "13",
+   "NumericValue": 0.13
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 8818892,
+   "Value": "3",
+   "NumericValue": 0.03
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 8819253,
+   "Value": "8",
+   "NumericValue": 0.08
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 5323443,
+   "Value": "35",
+   "NumericValue": 0.35
+  },
+  {
+   "code": "LEAD_4",
+   "Id": 9505324,
+   "Value": "26",
+   "NumericValue": 0.26
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 4782028,
+   "Value": "34",
+   "NumericValue": 0.34
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 4854547,
+   "Value": "12",
+   "NumericValue": 0.12
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 9259159,
+   "Value": "1",
+   "NumericValue": 0.01
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 6526033,
+   "Value": "16",
+   "NumericValue": 0.16
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 5971355,
+   "Value": "24",
+   "NumericValue": 0.24
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 6468618,
+   "Value": "9",
+   "NumericValue": 0.09
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 1980592,
+   "Value": "11",
+   "NumericValue": 0.11
+  },
+  {
+   "code": "LEAD_2",
+   "Id": 2931752,
+   "Value": "2",
+   "NumericValue": 0.02
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 2964856,
+   "Value": "75",
+   "NumericValue": 0.75
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 3953632,
+   "Value": "20",
+   "NumericValue": 0.2
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 6480394,
+   "Value": "79",
+   "NumericValue": 0.79
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 6637925,
+   "Value": "6",
+   "NumericValue": 0.06
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 4895375,
+   "Value": "42",
+   "NumericValue": 0.42
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 6882988,
+   "Value": "38",
+   "NumericValue": 0.38
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 9327803,
+   "Value": "36",
+   "NumericValue": 0.37
+  },
+  {
+   "code": "LEAD_3",
+   "Id": 8406207,
+   "Value": "34",
+   "NumericValue": 0.34
+  }
+ ],
+ "NumericValue_less_precise_than_Value": {
+  "records": 7429,
+  "indicators": 8,
+  "top": [
+   [
+    "GHE_DALYNUM",
+    2144
+   ],
+   [
+    "GHE_YLLNUM",
+    2114
+   ],
+   [
+    "GHE_YLDRATE",
+    1407
+   ],
+   [
+    "GHE_YLLRATE",
+    716
+   ],
+   [
+    "GHE_YLDNUM",
+    568
+   ],
+   [
+    "ITU_IDI",
+    309
+   ],
+   [
+    "ITU_ICT_2",
+    166
+   ],
+   [
+    "NTD_ONCTREAT",
+    5
+   ]
+  ]
+ },
+ "NumericValue_less_precise_examples": [
+  {
+   "code": "ITU_ICT_2",
+   "Id": 7179568,
+   "Value": "123.8742651",
+   "NumericValue": 123.87427
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 3635236,
+   "Value": "106.5075448",
+   "NumericValue": 106.50755
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 3115094,
+   "Value": "106.2255329",
+   "NumericValue": 106.22553
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 2092578,
+   "Value": "39.37666576",
+   "NumericValue": 39.37667
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 6543430,
+   "Value": "91.90938245",
+   "NumericValue": 91.90939
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 7795765,
+   "Value": "111.9146632",
+   "NumericValue": 111.91467
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 4787879,
+   "Value": "152.1251818",
+   "NumericValue": 152.12518
+  },
+  {
+   "code": "ITU_ICT_2",
+   "Id": 8748839,
+   "Value": "86.93709732",
+   "NumericValue": 86.9371
+  }
+ ],
+ "low_greater_than_high": {
+  "records": 0,
+  "indicators": 0,
+  "top": []
+ },
+ "low_greater_than_high_examples": [],
+ "numeric_outside_low_high": {
+  "records": 993,
+  "indicators": 21,
+  "top": [
+   [
+    "SA_0000001416",
+    397
+   ],
+   [
+    "NUTRITION_ANAEMIA_PREGNANT_NUM",
+    314
+   ],
+   [
+    "NUTRITION_ANAEMIA_CHILDREN_NUM",
+    105
+   ],
+   [
+    "SA_0000001822",
+    50
+   ],
+   [
+    "SA_0000001409",
+    40
+   ],
+   [
+    "NUTRITION_ANAEMIA_NONPREGNANT_NUM",
+    20
+   ],
+   [
+    "SRH_ABORTION_RATE",
+    12
+   ],
+   [
+    "FOODBORNE_YLL_CASE",
+    8
+   ],
+   [
+    "FOODBORNE_YLD_CASE",
+    7
+   ],
+   [
+    "SA_0000001751_ARCHIVED",
+    6
+   ],
+   [
+    "SA_0000001822_ARCHIVED",
+    6
+   ],
+   [
+    "FOODBORNE_DALY_CASE",
+    6
+   ],
+   [
+    "MDG_0000000034",
+    5
+   ],
+   [
+    "FOODBORNE_DTH_CASE",
+    5
+   ],
+   [
+    "WSH_10_WAT",
+    3
+   ]
+  ]
+ },
+ "numeric_outside_low_high_examples": [
+  {
+   "code": "MDG_0000000034",
+   "Id": 8101092,
+   "Value": "… [27-42]",
+   "NumericValue": 0.0,
+   "Low": 27.0,
+   "High": 42.0
+  },
+  {
+   "code": "MDG_0000000034",
+   "Id": 2210304,
+   "Value": "… [58-86]",
+   "NumericValue": 0.0,
+   "Low": 58.0,
+   "High": 86.0
+  },
+  {
+   "code": "MDG_0000000034",
+   "Id": 2213887,
+   "Value": "… [20-32]",
+   "NumericValue": 0.0,
+   "Low": 20.0,
+   "High": 32.0
+  },
+  {
+   "code": "MDG_0000000034",
+   "Id": 4517654,
+   "Value": "… [36-55]",
+   "NumericValue": 0.0,
+   "Low": 36.0,
+   "High": 55.0
+  },
+  {
+   "code": "MDG_0000000034",
+   "Id": 6701661,
+   "Value": "… [31-67]",
+   "NumericValue": 0.0,
+   "Low": 31.0,
+   "High": 67.0
+  },
+  {
+   "code": "SA_0000001746",
+   "Id": 7981380,
+   "Value": "7.2 [5.8-.09]",
+   "NumericValue": 7.2,
+   "Low": 0.09,
+   "High": 5.8
+  },
+  {
+   "code": "SA_0000001746_ARCHIVED",
+   "Id": 7598632,
+   "Value": "7.2 [0.1-5.8]",
+   "NumericValue": 7.2,
+   "Low": 0.09,
+   "High": 5.8
+  },
+  {
+   "code": "SA_0000001749_ARCHIVED",
+   "Id": 7587846,
+   "Value": "4.0 [4.2-4.9]",
+   "NumericValue": 4.0,
+   "Low": 4.2,
+   "High": 4.9
+  },
+  {
+   "code": "SA_0000001749_ARCHIVED",
+   "Id": 3468479,
+   "Value": "1.2 [0.7-0.9]",
+   "NumericValue": 1.2,
+   "Low": 0.7,
+   "High": 0.9
+  },
+  {
+   "code": "SA_0000001751_ARCHIVED",
+   "Id": 6244563,
+   "Value": "20.4 [20.7-21.3]",
+   "NumericValue": 20.4,
+   "Low": 20.7,
+   "High": 21.3
+  },
+  {
+   "code": "SA_0000001751_ARCHIVED",
+   "Id": 6402497,
+   "Value": "11.6 [11.8-12.7]",
+   "NumericValue": 11.6,
+   "Low": 11.8,
+   "High": 12.7
+  },
+  {
+   "code": "SA_0000001751_ARCHIVED",
+   "Id": 1945456,
+   "Value": "31.0 [31.3-34.9]",
+   "NumericValue": 31.0,
+   "Low": 31.3,
+   "High": 34.9
+  },
+  {
+   "code": "SA_0000001751_ARCHIVED",
+   "Id": 4485887,
+   "Value": "17.2 [17.3-19.6]",
+   "NumericValue": 17.2,
+   "Low": 17.3,
+   "High": 19.6
+  },
+  {
+   "code": "SA_0000001751_ARCHIVED",
+   "Id": 6207887,
+   "Value": "14.6 [14.9-16]",
+   "NumericValue": 14.6,
+   "Low": 14.9,
+   "High": 16.0
+  },
+  {
+   "code": "SA_0000001751_ARCHIVED",
+   "Id": 8767236,
+   "Value": "22.8 [22.9-24.0]",
+   "NumericValue": 22.8,
+   "Low": 22.9,
+   "High": 24.0
+  },
+  {
+   "code": "SA_0000001749",
+   "Id": 6671475,
+   "Value": "4.0 [4.2-4.9]",
+   "NumericValue": 4.0,
+   "Low": 4.2,
+   "High": 4.9
+  },
+  {
+   "code": "SA_0000001749",
+   "Id": 9235921,
+   "Value": "1.2 [0.7-0.9]",
+   "NumericValue": 1.2,
+   "Low": 0.7,
+   "High": 0.9
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8096097,
+   "Value": "84.5 [77.5 - 78.6]",
+   "NumericValue": 84.4966596,
+   "Low": 77.4969316,
+   "High": 78.5853476
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8312309,
+   "Value": "92.5 [80.3 - 86.6]",
+   "NumericValue": 92.54599,
+   "Low": 80.2663262,
+   "High": 86.5785981
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8398018,
+   "Value": "93.2 [79.3 - 87.9]",
+   "NumericValue": 93.2384796,
+   "Low": 79.2887153,
+   "High": 87.889231
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8402160,
+   "Value": "91.9 [81.7 - 85.4]",
+   "NumericValue": 91.911064,
+   "Low": 81.6836857,
+   "High": 85.3517856
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8502457,
+   "Value": "84.1 [76.9 - 79.4]",
+   "NumericValue": 84.0870609,
+   "Low": 76.8536656,
+   "High": 79.3952898
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8612127,
+   "Value": "89.8 [80.2 - 87.4]",
+   "NumericValue": 89.7764798,
+   "Low": 80.2464227,
+   "High": 87.3809762
+  },
+  {
+   "code": "SA_0000001409",
+   "Id": 8657395,
+   "Value": "80.0 [72.2 - 78.6]",
+   "NumericValue": 79.9527167,
+   "Low": 72.190432,
+   "High": 78.6331627
+  }
+ ],
+ "NumericValue_null_but_Value_numberlike": {
+  "records": 58008,
+  "indicators": 169,
+  "top": [
+   [
+    "WSH_SANITATION_OD",
+    14023
+   ],
+   [
+    "HHS_LAWPOLICY",
+    3597
+   ],
+   [
+    "CHOLERA_0000000001",
+    2253
+   ],
+   [
+    "CHOLERA_0000000003",
+    2153
+   ],
+   [
+    "M_Group",
+    1755
+   ],
+   [
+    "O_Group",
+    1755
+   ],
+   [
+    "P_Group",
+    1755
+   ],
+   [
+    "W_Group",
+    1755
+   ],
+   [
+    "E_Group",
+    1755
+   ],
+   [
+    "R_Group",
+    1548
+   ],
+   [
+    "W-MM_Group",
+    1365
+   ],
+   [
+    "SA_0000001518",
+    1189
+   ],
+   [
+    "SA_0000001699",
+    1160
+   ],
+   [
+    "TOBACCO_MPOWER_NTCP",
+    1037
+   ],
+   [
+    "SA_0000001520",
+    934
+   ]
+  ]
+ },
+ "Value_empty_but_NumericValue_present": {
+  "records": 12,
+  "indicators": 2,
+  "top": [
+   [
+    "TB_e_prev_num",
+    9
+   ],
+   [
+    "HRH_43",
+    3
+   ]
+  ]
+ },
+ "non_numeric_in_float_fields": {},
+ "TimeDim_non_integer": {
+  "records": 0,
+  "indicators": 0,
+  "top": []
+ },
+ "nan_or_inf": {},
+ "extra_fields_seen": {},
+ "duplicate_ids_within_indicator": {},
+ "ids_shared_across_indicators": {
+  "n_ids_repeated": 0,
+  "examples": []
+ },
+ "IndicatorCode_field_mismatch": {},
+ "empty_indicators": [
+  "EMFLIMITPOWERDENSITY900",
+  "EQ_OVERWEIGHTADULT",
+  "HRH_05",
+  "HRH_16",
+  "HRH_17",
+  "EMFLIMITELECTRIC900",
+  "EMFLIMITPOWERDENSITY1800",
+  "FINPROTECTION_IMP_PG_310",
+  "fpsmo",
+  "HRH_20",
+  "HRH_21",
+  "HRH_22",
+  "HRH_23",
+  "HRH_24",
+  "HRH_28",
+  "HRH_29",
+  "IHR05",
+  "HIV_0000000015",
+  "EQ_CONDOMUSE",
+  "HRH_01",
+  "HRH_02",
+  "HRH_03",
+  "HRH_04",
+  "HRH_08",
+  "HRH_09",
+  "FINPROTECTION_IMP_PG_190",
+  "HRH_13",
+  "HRH_15",
+  "HRH_18",
+  "HRH_33",
+  "HSS_COMPREHENSIVEHEALTHPOLICY",
+  "AIR_10",
+  "AIR_12",
+  "AIR_16",
+  "AIR_3",
+  "AIR_36",
+  "AIR_46",
+  "AIR_5",
+  "HRH_10",
+  "HRH_11",
+  "HRH_12",
+  "HRH_14",
+  "HRH_19",
+  "HRH_26",
+  "HRH_27",
+  "IHR01",
+  "IHR04",
+  "IHR10",
+  "MH_21",
+  "MH_23",
+  "HRH_30",
+  "HRH_31",
+  "HRH_32",
+  "fps",
+  "IHR02",
+  "IHR06",
+  "IHR08",
+  "IHR11",
+  "IHR13",
+  "imr",
+  "AIR_13",
+  "AIR_14",
+  "AIR_17",
+  "AIR_3_1",
+  "AIR_43",
+  "AIR_44",
+  "HRH_06",
+  "HRH_07",
+  "fullv",
+  "GB_XPD_RSDV",
+  "HRH_25",
+  "LEPTO_YLL100K",
+  "MH_22",
+  "MORT_500",
+  "mslv",
+  "NCD_BMI_MINUS2A",
+  "HSS_MONITORPROGRESS",
+  "IHR03",
+  "IHR07",
+  "IHR09",
+  "IHR12",
+  "itnch",
+  "MORT_400",
+  "LEPTO_YLD100K",
+  "M_def_1_text_youth",
+  "NCD_BMI_PLUS1A",
+  "NCD_BMI_PLUS2A",
+  "LEPTO_DALY",
+  "LEPTO_DALY100K",
+  "LEPTO_MORBIDITY",
+  "itnwm",
+  "LEPTO_MORTALITY",
+  "LEPTO_YLD",
+  "LEPTO_YLL",
+  "M_def_1_prev_adult",
+  "AIR_18",
+  "AIR_4",
+  "AIR_50",
+  "AIR_51",
+  "M_def_2_prev_adult",
+  "NHAGGHEGDP",
+  "NHAOOPSTHE",
+  "NHAPREPAIDTHE",
+  "M_Est_tob_daily",
+  "M_Est_tob_daily_crude",
+  "M_smkless_age_range_adult",
+  "M_smkless_def_text_adult",
+  "M_smkless_def_text_youth",
+  "M_def_1_prev_youth",
+  "M_def_1_text_adult",
+  "M_def_2_prev_youth",
+  "M_def_2_text_adult",
+  "M_def_2_text_youth",
+  "M_smkless_prev_adult",
+  "M_Est_cig_curr_crude",
+  "M_Est_cig_daily",
+  "M_smkless_age_range_youth",
+  "M_smkless_svy_national_youth",
+  "M_survey_title_adult",
+  "M_svy_national_youth",
+  "M_svy_yr_adult",
+  "MALARIA003",
+  "M_Est_cig_daily_crude",
+  "M_smkless_survey_title_youth",
+  "M_smkless_svy_yr_adult",
+  "M_survey_title_youth",
+  "M_svy_national_adult",
+  "MALARIA002",
+  "M_smkless_svy_national_adult",
+  "M_smkless_svy_yr_youth",
+  "M_svy_age_adult",
+  "M_smkless_prev_youth",
+  "M_smkless_survey_title_adult",
+  "M_svy_age_youth",
+  "M_svy_yr_youth",
+  "MALARIA001",
+  "nmr",
+  "NTD_2",
+  "GHED_CHE_pc_PPP_SHA2011",
+  "NTD_TSOL2",
+  "NTD_DRACASES",
+  "OA_DMFT",
+  "obesewm",
+  "GHED_EXT_pc_PPP_SHA2011",
+  "O_Avail_hlthSPACEclin",
+  "GHED_PVT-D_pc_PPP_SHA2011",
+  "NTD_3",
+  "MALARIA004",
+  "MDG_0000000005",
+  "MDG_0000000018",
+  "MDG_0000000019",
+  "MDG_0000000013",
+  "MDG_0000000022",
+  "MDG_0000000006_AGE1519",
+  "MALARIA005",
+  "MDG_0000000005_AGE1519",
+  "MDG_0000000014",
+  "MDG_0000000016",
+  "MDG_0000000023",
+  "GHED_GGHE-D_pc_PPP_SHA2011",
+  "MDG_0000000021",
+  "MDG_0000000024",
+  "ORGANLIVERNUM",
+  "ORGANTOTALRATE",
+  "overwgt5",
+  "ORGANTOTALDECRATE",
+  "ort",
+  "overwgt3",
+  "ORGANKIDNEYRATE",
+  "ORGANLIVERRATE",
+  "ORGANPOP",
+  "ORGANTOTALDECNUM",
+  "SA_0000001698_ARCHIVED",
+  "GHED_OOP_pc_PPP_SHA2011",
+  "SA_0000001697_ARCHIVED",
+  "SA_0000001729_ARCHIVED",
+  "MDG_0000000025_AGE1519",
+  "MDG_0000000027",
+  "SA_0000001740_ARCHIVED",
+  "pncall3",
+  "pnchome",
+  "poliov",
+  "R_admin_duty_free_limited",
+  "PercposMSM",
+  "PercposSW",
+  "pncall",
+  "pnchome5",
+  "ORGANKIDNEYNUM",
+  "ORGANTOTALNUM",
+  "ors",
+  "R_admin_duty_free_allowance",
+  "SA_0000001756_ARCHIVED",
+  "SA_0000001761_ARCHIVED",
+  "RHR_IPV",
+  "pncall5",
+  "pnchome3",
+  "R_admin_tax_stamps",
+  "Rev_year",
+  "SDGAIRBOD",
+  "sba5",
+  "SDGMALARIA",
+  "SDGOOP",
+  "SG_REG_BRTH",
+  "TB_new_snuoth",
+  "SDGHIV1524",
+  "SDGODA02",
+  "SDGROADAGE",
+  "TB_new_clindx",
+  "TB_new_snsuoth",
+  "TB_new_sp",
+  "TB_ret_nrel",
+  "TB_ret_rel",
+  "TOBACCO_0000000192",
+  "TOBACCO_0000000344",
+  "TOBACCO_0000000346",
+  "TB_ret_rel_labconf",
+  "SG_REG_CENSUSN",
+  "TB_newret_oth",
+  "TB_ret_rel_clindx",
+  "TOBACCO_0000000209",
+  "TOBACCO_0000000212",
+  "TOBACCO_0000000213",
+  "TOBACCO_0000000361",
+  "TOBACCO_0000000364",
+  "TOBACCO_0000000366",
+  "TOBACCO_0000000367",
+  "TOBACCO_0000000368",
+  "TOBACCO_0000000347",
+  "SI_POV_EMP1",
+  "TOBACCO_0000000362",
+  "TOBACCO_0000000365",
+  "TOBACCO_0000000371",
+  "TOBACCO_0000000389",
+  "TOBACCO_0000000390",
+  "TOBACCO_0000000393",
+  "TB_rr_mdr",
+  "tfr",
+  "TOBACCO_0000000210",
+  "TOBACCO_0000000342",
+  "TOBACCO_0000000345",
+  "TOBACCO_0000000363",
+  "TOBACCO_0000000369",
+  "stunt3",
+  "stunt5",
+  "sba",
+  "SDG_SH_STA_SCIDEN",
+  "TB_new_ep",
+  "SDGTOBACCO",
+  "TOBACCO_0000000392",
+  "TB_c_ret_tsr",
+  "WHS10_1",
+  "TOBACCO_0000000395",
+  "TB_c_new_snep_tsr",
+  "TOBACCO_0000000505",
+  "TOTENV_70",
+  "u5mr",
+  "TOBACCO_0000000372",
+  "TOBACCO_0000000391",
+  "TOBACCO_0000000396",
+  "TB_ret_rel_ep",
+  "TB_treatment_coverage",
+  "TOBACCO_0000000211",
+  "TOBACCO_0000000506",
+  "WHS_PBR",
+  "WHS10_10",
+  "WHS10_6",
+  "TB_effective_treatment_coverage",
+  "WHS10_2",
+  "WHS10_3",
+  "WHS10_5",
+  "UHC_INDEX_ACTUAL",
+  "UHC_TB_DT",
+  "uweight3",
+  "uweight5",
+  "VIOLENCE_BULLIED",
+  "UHC_NCD_NONELEVBP",
+  "UHC_TOBACCONO",
+  "WHS10_4",
+  "WHS3_47",
+  "WHS3_51",
+  "WHS2_161",
+  "WHS2_171",
+  "WHS2_515",
+  "WHS2_516",
+  "WHS4_111_AGE1519",
+  "WHS2_152",
+  "WHS2_160",
+  "WHS2_164",
+  "WHS2_165",
+  "WHS2_170",
+  "WHS2_174",
+  "WHS3_48",
+  "WHS3_54",
+  "TOBACCO_0000000370",
+  "TOBACCO_0000000386",
+  "TOBACCO_0000000387",
+  "TOBACCO_0000000388",
+  "TOBACCO_0000000394",
+  "WHS2_523",
+  "TB_c_new_tsr",
+  "TB_e_mdr_num",
+  "WHS10_7",
+  "vita",
+  "WHS4_99",
+  "WHS6_100",
+  "WHS6_148",
+  "WHS3_522",
+  "WHS7_105",
+  "WHS4_107",
+  "WHS4_108",
+  "WHS4_124",
+  "W21_emissions_B",
+  "SA_0000001503_ARCHIVED",
+  "WHS6_144",
+  "WHS7_104",
+  "WHS7_108",
+  "WHS7_149",
+  "WHS7_150",
+  "WHS7_156",
+  "WHS9_86",
+  "WHS6_140",
+  "WHS6_520",
+  "WHS7_103",
+  "WHS7_120",
+  "WHS7_134",
+  "WHS7_139",
+  "TOBACCO_0000000507",
+  "TOTENV_90",
+  "UHC_DATA_AVAIL_CODE",
+  "UHC_HRHSURGEONDENSITY",
+  "UHC_NCD_FPG",
+  "WHS2_166",
+  "WHS2_167",
+  "WHS2_168",
+  "WHS2_514",
+  "WHS3_40",
+  "W27_smokeless_prod_ban",
+  "VIOLENCE_PHYSICAL_FIGHTING",
+  "WHS3_52",
+  "WHS6_123",
+  "WHS6_127",
+  "WHS6_150",
+  "WHS6_517",
+  "WHS6_518",
+  "WHS6_519",
+  "WHS7_113",
+  "WHS7_143",
+  "WHS7_147",
+  "WHS9_85",
+  "WHS9_89",
+  "WHS9_90",
+  "WHS9_92",
+  "WHS9_93",
+  "SA_0000001520_ARCHIVED",
+  "WHS9_91",
+  "WHS9_96",
+  "WHS9_87",
+  "WHS9_88",
+  "WHS9_94",
+  "WHS9_95",
+  "WHS9_CS",
+  "wast5",
+  "WHOSIS_000008",
+  "W26_plainSPACEpackaging_A",
+  "wast3",
+  "WHOSIS_000005",
+  "WHOSIS_000009",
+  "WHOSIS_000010",
+  "WHOSIS_000012",
+  "AIR_45",
+  "AIR_6",
+  "AIR_61",
+  "AIR_8",
+  "AMR_GI_002",
+  "AMR_GI_003",
+  "Camp_airtime",
+  "anc45",
+  "WHOSIS_000013",
+  "AIR_63",
+  "AIR_9",
+  "AMR_GI_001",
+  "anc15",
+  "anc4",
+  "cci2030",
+  "CCO_WHS9_85",
+  "cpmo",
+  "csection5",
+  "dptv",
+  "EMFLIMITELECTRIC1800",
+  "E15d_csr_ban",
+  "E20_subnational_exists",
+  "ORALHEALTH_ORALDISEASES",
+  "NUTRITION_WASTING_TREATMENT",
+  "FOODBORNE_DTH_GE5",
+  "Yth_nonsmoked_svy_yr",
+  "IHRSPAR_CAPACITY13",
+  "E19_indirect_ad_fines",
+  "OBGYN_ADMISSIONS_ABORTION",
+  "IHRSPAR_CAPACITY03",
+  "FOODBORNE_DALY_100k_LT5",
+  "AIR_71",
+  "WCO_FUNDING_LEVEL_PER100",
+  "WCO_DISTRIBUTION_INTANDLOC_PER100",
+  "WCO_CORESTAFFCPCP_PER100",
+  "SA_0000001828_AA",
+  "WCO_PARTNERSDONORS",
+  "FOODBORNE_DALY_TOTAL",
+  "IHRSPAR_CAPACITY02",
+  "FOODBORNE_DALY_CASE_GE5",
+  "FOODBORNE_YLL_CASE_LT5",
+  "IHRSPAR_CAPACITY12",
+  "Adult_curr_e-cig",
+  "MIN_IPC_REQTS_MET",
+  "NLIS_NU_CA_114",
+  "IHRSPAR_CAPACITY08",
+  "WCO_TEAMCOMPOSITION_NUM",
+  "cpmowho",
+  "SA_0000001846",
+  "FOODBORNE_DALY_LT5",
+  "HAZARD_YLD_GE5",
+  "WCO_TEAMCOMPOSITION_PER100",
+  "uwgt5",
+  "CARE_SEEK",
+  "GHE_YLD_NUMERIC",
+  "Adult_daily_smokeless",
+  "IHRSPAR_CAPACITY05",
+  "WCO_SEAHPRTRAINING_GROUPED_PER100",
+  "vbcg",
+  "NLIS_NU_CA_095",
+  "WCO_FUNDING_TYPE",
+  "POP_PERCEIVED_BARRIERS_CARE_EUROSTAT",
+  "FOODBORNE_DTH_100K_LT5",
+  "WCO_UNCOLLABORATION",
+  "HIV_0000000028",
+  "FOODBORNE_YLL_100K_TOTAL",
+  "E8_direct_ad_fines",
+  "ebreast5",
+  "FOODBORNE_YLD_LT5",
+  "FOODBORNE_YLD_TOTAL",
+  "ESSENTIAL_HEALTH_SERVICES_COVERAGE",
+  "WCO_INTERGOVERNMENTALORGANIZATIONS",
+  "NUTRITION_VOLTRON",
+  "WCO_FUNDING_TYPE_STRATEGY_PER100",
+  "GHE_DALY_NUMERIC",
+  "FOODBORNE_YLD_CASE_TOTAL",
+  "WCO_SEAHPRTRAINING",
+  "GHE_DEATHS_NUMERIC",
+  "ORALHEALTH_EMLDENTALPREP",
+  "M_Est_cig_daily_std",
+  "FOODBORNE_YLL_100K_GE5",
+  "ZOONOTIC_DISEASES_SPILLOVER",
+  "FOODBORNE_YLD_GE5",
+  "WCO_TOTALSTAFFCO_PER100",
+  "SA_0000001836",
+  "WCO_PROGRAMBUDGET_NUM",
+  "HEP_TEST_TREAT_NUM_VOLTRON",
+  "Adult_curr_cig_smoking",
+  "HAZARD_DALY_GE5",
+  "WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100",
+  "WCO_CORESTAFFCPCP_NUM",
+  "FOODBORNE_ILL_TOTAL",
+  "SA_0000001848",
+  "HEP_OVERVIEW_VOLTRON",
+  "Adult_curr_tob_use",
+  "FOODBORNE_ILL_LT5",
+  "WCO_COLINKS",
+  "URBAN_POP_SLUM",
+  "FOODBORNE_DALY_CASE_TOTAL",
+  "FOODBORNE_DTH_100K_GE5",
+  "WCO_GOVERNMENTCOLLABORATION",
+  "IMP_REG_SYSTEMS_TARGETED_HEALTH_PRODUCTS",
+  "HAZARD_DTH_LT5",
+  "HAZARD_DALY_LT5",
+  "AIR_72",
+  "Adult_nonsmoked_svy_title",
+  "vfull",
+  "FOODBORNE_ILL_GE5",
+  "Adult_curr_tob_smoking",
+  "WCO_TOTALSTAFFCO_NUM",
+  "WCO_PARTNERSDONORS_GROUPED_PER100",
+  "HEP_EMTCT_VOLTRON",
+  "HEPATITIS_HCV_DEATHS_NUM",
+  "NUTRITION_WH_2_NUM",
+  "WCO_HEADSWHO_WRS_NUM",
+  "IHRSPAR_CAPACITY07",
+  "WCO_PROGRAMBUDGET_PER100",
+  "NONNATIONAL_HEALTHCARE_ACCESS",
+  "WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100",
+  "FOODBORNE_DTH_LT5",
+  "WCO_TYPEOFSTAFF_CO_PER100",
+  "LTC_OLDER_PEOPLE",
+  "FOODBORNE_YLL_CASE_GE5",
+  "IHRSPAR_CAPACITY06",
+  "Adult_curr_smokeless",
+  "FOODBORNE_YLD_100K_TOTAL",
+  "SIMEX_HEP_AND_RESPONSE_CAP_ASSESS",
+  "FOODBORNE_YLD_100K_LT5",
+  "ABORTION_ADMISSIONS",
+  "NCD_CCS_SatTransFat",
+  "Adult_nonsmoked_svy_yr",
+  "bmi30wm",
+  "AIR_75",
+  "WCO_TOTALCO_NUM",
+  "HAZARD_YLL_TOTAL",
+  "FOODBORNE_DALY_100k_TOTAL",
+  "R_afford_trend_growth_rate",
+  "HAZARD_ILL_LT5",
+  "IHRSPAR_CAPACITY04",
+  "ORALHEALTH_FREESUGARSREDUCTION",
+  "fpsmowho",
+  "FOODBORNE_DTH_TOTAL",
+  "FOODBORNE_DALY_100k_GE5",
+  "Adult_svy_age_range",
+  "FULL_EQUAL_ACCESS_SRHC",
+  "WCO_UNCOLLABORATION_GROUPED_PER100",
+  "Adult_nonsmoked_age_grp",
+  "FOODBORNE_YLL_LT5",
+  "FOODBORNE_YLD_CASE_LT5",
+  "HAZARD_YLL_LT5",
+  "WCO_STAFFING_GPW13_NUM",
+  "HEALTHCARE_GREENHOUSE_GAS_EMISSION",
+  "vzdpt",
+  "WCO_GOVERNMENTCOLLABORATION_GROUPED_PER100",
+  "WCO_CSSPRIORITIES_GROUP_PER100",
+  "HEP_TEST_TREAT_PCT_VOLTRON",
+  "HAZARD_YLL_GE5",
+  "HEALTH_FACILITIES_POST_RAPE_CARE",
+  "bcgv",
+  "Adult_survey_title",
+  "SA_0000001847",
+  "AIR_73",
+  "HAZARD_ILL_TOTAL",
+  "FOODBORNE_ILL_100K_LT5",
+  "NUTRITION_ANE_IFA_W_90P",
+  "FOODBORNE_YLL_TOTAL",
+  "FOODBORNE_DALY_CASE_LT5",
+  "WASH_COVERAGE_HEALTHCARE_FACILITIES",
+  "M_Est_smk_daily_std",
+  "WCO_HWCO_PER100",
+  "WCO_KEYFUNCTIONS",
+  "NLIS_NU_CA_003",
+  "GHE_YLL_NUMERIC",
+  "NLIS_NU_CA_115",
+  "vmsl",
+  "O_mCessation",
+  "HIV_0000000029",
+  "WHO_LOCATIONFACILITIES_GROUPED_PER100",
+  "Adult_svy_yr",
+  "AIR_74",
+  "FOODBORNE_YLD_100K_GE5",
+  "FOODBORNE_YLL_CASE_TOTAL",
+  "HEP_GAM_VOLTRON",
+  "FOODBORNE_DTH_100K_TOTAL",
+  "vpolio",
+  "cci",
+  "cpmt",
+  "csection",
+  "ebreast",
+  "IHRSPAR_CAPACITY01",
+  "Adult_nonsmoked_national",
+  "HAZARD_DTH_GE5",
+  "HAZARD_DTH_TOTAL",
+  "IHRSPAR_CAPACITY10",
+  "HIV_CONDOMSDIST_NUM",
+  "SDGIPV",
+  "IHRSPAR_CAPACITY11",
+  "FOODBORNE_DALY_GE5",
+  "Adult_svy_national",
+  "HAZARD_YLD_TOTAL",
+  "ORALHEALTH_SERVICESPHCFACILITIES",
+  "WCO_KEYFUNCTIONS_GROUPED_PER100",
+  "POP_PERCEIVED_BARRIERS_CARE_DHS",
+  "HAZARD_YLD_LT5",
+  "FOODBORNE_ILL_100K_GE5",
+  "SA_0000001837",
+  "SA_0000001838",
+  "HAZARD_DALY_TOTAL",
+  "FOODBORNE_ILL_100K_TOTAL",
+  "NLIS_NU_CA_049",
+  "NLIS_NU_CA_041",
+  "Youth_svy_yr",
+  "M_Est_smk_daily",
+  "IHRSPAR_CAPACITY09",
+  "HAZARD_ILL_GE5",
+  "POP_TOTAL_BIRTHS_NUM",
+  "FOODBORNE_YLD_CASE_GE5",
+  "R_afford_cat_2",
+  "SCORE_INDEX_IMPROVED_HIS",
+  "WHO_LOCATIONFACILITIES",
+  "ORALHEALTH_DENTALAMALGAMPHASEDOWN",
+  "FOODBORNE_YLL_GE5",
+  "FOODBORNE_YLL_100K_LT5",
+  "sevwast5",
+  "MENTAL_HEALTH_SERVICE_COVERAGE",
+  "POP_COVERED_SOCIAL_PROT_BENEFIT",
+  "SA_0000001835",
+  "MALARIA_TREATMENT_COVERAGE",
+  "Adult_daily_cig_smoking",
+  "Adult_daily_tob_use",
+  "WCO_CSSPRIORITIES",
+  "Adult_daily_tob_smoking",
+  "M_Est_tob_daily_std",
+  "Adult_daily_e-cig",
+  "NLIS_NU_CA_053",
+  "NLIS_NU_CA_116",
+  "vdpt"
+ ]
+}
