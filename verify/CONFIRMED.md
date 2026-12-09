@@ -8,6 +8,8 @@ Prior public reports: web searches for the indicator codes together with "error"
 
 ---
 
+> **Link update, 2026-12-09:** the WHO GHO API reassigns record `Id`s when it refreshes, so the original `$filter=Id eq …` example links (snapshot 2026-12-07) stopped resolving although the data cells themselves are unchanged. All example links now select the cell by `IndicatorCode` + `SpatialDim` + `TimeDim` (+ `Dim1/2/3`) and were re-checked on 2026-12-09: each returns the value cited in the text. The RC07 link now points to the cell the text quotes (UN region 2, 2019) rather than region 142 in 1995. Record Ids in `verify/verdicts.csv` and `corrections/corrections.csv.gz` refer to the 2026-12-07 snapshot; match on IndicatorCode, location, year and dims instead. Mapping and check: `verify/tools/stable_links.py`.
+
 ## 1. `GHE_YLDRATE` (YLDs per 100 000) mostly contains **DALY rates**
 - **What:** For 100,202 of 107,569 cells that have a non-trivial YLL rate (93%), GHE_YLDRATE equals GHE_DALYRATE to within 1%. In those cells the population implied by YLDRATE (GHE_YLDNUM / YLDRATE) is a median 0.32× the population implied by DALYRATE, while the YLL- and DALY-implied populations agree (ratio 1.000). So DALYRATE and the count indicators are internally consistent, and YLDRATE is the series that is wrong.
 - **Extent:** 165,900 records in the indicator. Substitution rate is 96% for sex- and age-specific cells, about 45% for all-ages male/female cells, and 34% for both-sexes cells. All 34 regional/income aggregates are affected, for both years (2000, 2012).
@@ -42,7 +44,7 @@ Prior public reports: web searches for the indicator codes together with "error"
 ## 5. Foodborne disease burden (14 `FOODBORNE_*` indicators): records unattributable
 - **What:** Up to 15 records share the same (GLOBAL, year, age group, hazard group, hazard subgroup) key with different values and no distinguishing field (Comments, DataSourceDim and ExtraFields are all empty). Example: 15 FOODBORNE_DALY records for GLOBAL 2000 under-5 "IPA", ranging from 0 to 1,207,272.
 - **Extent:** 132 duplicate groups × 14 indicators, about 1,450 records per indicator (≈20,300 records).
-- **Example:** https://ghoapi.azureedge.net/api/FOODBORNE_DALY?$filter=Id%20ge%20204703%20and%20Id%20le%20204717
+- **Example:** https://ghoapi.azureedge.net/api/FOODBORNE_DALY?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'AGEGROUP_YEARSUNDER5'%20and%20Dim2%20eq%20'FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF'%20and%20Dim3%20eq%20'FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IPA'
 - **Likely cause:** the specific-hazard dimension (a 4th dimension) was dropped because the GHO schema only carries Dim1–3. The hazard identity is lost, so the data can't be used.
 - **Users:** WHO FERG estimates (records dated 2026-06).
 
@@ -53,14 +55,14 @@ Prior public reports: web searches for the indicator codes together with "error"
 - **Why not legitimate:** anyone using the numeric field (API, CSV export) gets 0.16% instead of 16%.
 
 ## 7. `NUTRITION_ANAEMIA_CHILDREN_NUM`: UN-region uncertainty bounds missing a digit
-- **What:** For UN regions 2 (Africa) and 142 (Asia), every year: point 112,787 thousand, bounds [10,597–11,943]. The point is consistent with the WHO AFR region (102,515 [96,321–108,504]). The bounds are about 1/10 of the right size, with one digit truncated.
+- **What:** For UN regions 2 (Africa) and 142 (Asia), in every year 1995–2019 the bounds are about 1/10 of the point. Example: region 2, 2019: point 112,787 thousand, bounds [10,597–11,943]; region 142, 2019: 136,450 [11,385–15,971]. The point is consistent with the WHO AFR region (102,515 [96,321–108,504]). The bounds are about 1/10 of the right size, with one digit truncated.
 - **Extent:** 50 records (2 regions × 25 years). A few small countries (MCO, NIU, SMR) have related zero-bound artefacts.
-- **Example:** https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?$filter=Id%20eq%206037121
+- **Example:** https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?$filter=SpatialDim%20eq%20'2'%20and%20TimeDim%20eq%202019%20and%20Dim1%20eq%20'SEX_BTSX'
 - **Users:** anaemia estimates feed WHA global nutrition target 2 tracking.
 
 ## 8. Alcohol consumption 95% CIs that exclude their own point estimate (`SA_0000001822`, 2018; `SA_0000001409`, ARE)
 - **What:** SA_0000001822 ("total per capita (15+) consumption with 95%CI"), year 2018: 46 of 582 records (16 countries × 3 sexes) have the point far below the CI, e.g. BHS male 7.6 [21.7–27.4], THA male 13.4 [21.1–27.5], ATG male 10.3 [17–22.1]. In SA_0000001409 (abstainers, age-standardised), ARE alone has the point 5–8 pp above CIs that are sometimes degenerate (83.69–83.75). There is also a malformed bound in SA_0000001746 VCT: `'7.2 [5.8-.09]'`.
-- **Example:** https://ghoapi.azureedge.net/api/SA_0000001822?$filter=Id%20eq%209155955
+- **Example:** https://ghoapi.azureedge.net/api/SA_0000001822?$filter=SpatialDim%20eq%20'BHS'%20and%20TimeDim%20eq%202018%20and%20Dim1%20eq%20'SEX_MLE'
 - **Likely cause:** the CIs come from a different estimate vintage or row than the point.
 - **Users:** SDG 3.5.2 (alcohol per capita consumption) uses this family of indicators.
 
@@ -77,7 +79,7 @@ Prior public reports: web searches for the indicator codes together with "error"
 
 ## 11. HIV regional aggregate for SEAR is impossible (`HIV_ARTCOVERAGE`, `HIV_STATUSKNOWNART`)
 - **What:** SEAR ART coverage 2025 = 22 [16–27]%, while every reporting SEAR member is 44–82% (India 77%). The same holds every year 2013–2025. HIV_STATUSKNOWNART SEAR 2025 = 25%, while members are 70–92% (2015–2025).
-- **Example:** https://ghoapi.azureedge.net/api/HIV_ARTCOVERAGE?$filter=Id%20eq%20609631 , https://ghoapi.azureedge.net/api/HIV_STATUSKNOWNART?$filter=Id%20eq%20616529
+- **Example:** https://ghoapi.azureedge.net/api/HIV_ARTCOVERAGE?$filter=SpatialDim%20eq%20'SEAR'%20and%20TimeDim%20eq%202025 , https://ghoapi.azureedge.net/api/HIV_STATUSKNOWNART?$filter=SpatialDim%20eq%20'SEAR'%20and%20TimeDim%20eq%202025
 - **Why not legitimate:** all SEAR members except PRK (negligible HIV) report. No weighting of values in [44, 82] produces 22.
 - **Likely cause:** the aggregation is wrong, probably India's numerator was omitted while its denominator was kept. I have not verified this.
 - **Users:** SDG 3.3.1 context, World Health Statistics regional tables, 95-95-95 tracking.
@@ -85,7 +87,7 @@ Prior public reports: web searches for the indicator codes together with "error"
 
 ## 12. SDG 3.8.2 financial protection: corrupt urban/rural cells (`FINPROTECTION_CATA_TOT_10/25_POP`)
 - **What:** CPV 2001: national >10% share = 2.81%, but urban = **311.03%** and rural = **246.1%**; the >25% shares are 0.49 / 33.76 / 66.88. YEM 1998: national >10% = 6.09%, but urban 0.05 and rural 0.06, which are below the national figure and below the >25% shares (1.02 / 1.46).
-- **Example:** https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=Id%20eq%208378412
+- **Example:** https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=SpatialDim%20eq%20'CPV'%20and%20TimeDim%20eq%202001%20and%20Dim1%20eq%20'RESIDENCEAREATYPE_URB'
 - **Why not legitimate:** shares above 100%, the national total outside the urban–rural range, and the >25% share above the >10% share.
 - **Users:** SDG indicator 3.8.2 (reported data).
 
