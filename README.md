@@ -25,6 +25,12 @@
 
 **Republished copies:** World Bank 83.2%, UN SDG 89.9% and OWID 86.2% exact agreement with GHO across 818k cells. The rate of transcription-error signatures (×10ⁿ, sex/country swaps, year shifts) matches a null baseline. Where copies differ, the cause is vintage, and **GHO often carries the older estimates**.
 
+## Fix tracker
+
+[![Fix tracker: are the reported errors fixed?](https://img.shields.io/badge/fix%20tracker-weekly%20live%20check-1c5cab)](https://frostbyrne.github.io/agency-fix-tracker/)
+
+The errors confirmed here were reported to the publishing agency. The [Agency Accountability Tracker](https://frostbyrne.github.io/agency-fix-tracker/) re-queries the agency's live API every week and tests mechanically whether each reported error is still present: still wrong, partially fixed, fixed, or regressed. It records the date a fix was first seen and keeps an append-only history. Probes are samples of each issue, so a fixed probe does not mean every affected record is fixed. Issue IDs on the tracker are `GHO-RCnn` for this audit's root causes. Source: [Frostbyrne/agency-fix-tracker](https://github.com/Frostbyrne/agency-fix-tracker).
+
 ## Method
 
 1. **Snapshot** of all 3,095 GHO indicators (`fetch/`), with record counts verified against the server's `$count`, plus World Bank WDI/HNP, UN SDG and OWID series mapped to GHO codes (`data/series_map.csv`).
